@@ -1,5 +1,9 @@
 # Overriding Component Options at Run Time
 
+## Component Options
+
+View all component options [here](component-options)
+
 
 ## Custom Component Options
 

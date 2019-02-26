@@ -1,346 +1,899 @@
 <a name="configurationDefault"></a>
 
-## configurationDefault : <code>Object</code>
-Component Options
+ `configurationDefault`
+Component Configuration Options
 
 **Kind**: global constant
 
-* [configurationDefault](#configurationDefault) : <code>Object</code>
-    * [.settings](#configurationDefault.settings) : <code>Object</code>
-        * [.elements](#configurationDefault.settings.elements) ⇒ <code>Object</code>
-            * [.AvailContainer](#configurationDefault.settings.elements.AvailContainer) ⇒ <code>String</code>
-            * [.DetailsPageContainer](#configurationDefault.settings.elements.DetailsPageContainer) ⇒ <code>String</code>
-        * [.showCustomCategories](#configurationDefault.settings.showCustomCategories) : <code>Boolean</code>
-        * [.folder](#configurationDefault.settings.folder) : <code>String</code>
-        * [.guid](#configurationDefault.settings.guid) : <code>String</code>
-        * [.components](#configurationDefault.settings.components) : <code>Object</code>
-            * [.SearchProvider](#configurationDefault.settings.components.SearchProvider) : <code>Object</code>
-                * [.endpoint](#configurationDefault.settings.components.SearchProvider.endpoint) : <code>String</code>
-                * [.channels](#configurationDefault.settings.components.SearchProvider.channels) : <code>String</code>
-                * [.itemDetailsPath](#configurationDefault.settings.components.SearchProvider.itemDetailsPath) : <code>String</code>
-                * [.sort](#configurationDefault.settings.components.SearchProvider.sort) : <code>String</code>
-                * [.sortOptions](#configurationDefault.settings.components.SearchProvider.sortOptions) : <code>Array</code>
-                * [.teaserFragment](#configurationDefault.settings.components.SearchProvider.teaserFragment) : <code>String</code>
-            * [.AvailabilitySearchConsumer](#configurationDefault.settings.components.AvailabilitySearchConsumer) : <code>Object</code>
-                * [.spsDomain](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain) : <code>String</code>
-            * [.Map](#configurationDefault.settings.components.Map) : <code>Object</code>
-                * [.id](#configurationDefault.settings.components.Map.id) : <code>String</code>
-                * [.apiKey](#configurationDefault.settings.components.Map.apiKey) : <code>String</code>
-                * [.options](#configurationDefault.settings.components.Map.options) : <code>Object</code>
-                    * [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-                        * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-                        * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
-                    * [.zoom](#configurationDefault.settings.components.Map.options.zoom) : <code>Number</code>
-                * [.markerClusterEnable](#configurationDefault.settings.components.Map.markerClusterEnable) : <code>Boolean</code>
-                * [.markerClusterOpts](#configurationDefault.settings.components.Map.markerClusterOpts) : <code>Object</code>
-                    * [.gridSize](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize) : <code>Number</code>
-                    * [.maxZoom](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom) : <code>Number</code>
-            * [.QuoteList](#configurationDefault.settings.components.QuoteList) : <code>Object</code>
-                * [.buttons](#configurationDefault.settings.components.QuoteList.buttons) : <code>Object</code>
-                    * [.book](#configurationDefault.settings.components.QuoteList.buttons.book) : <code>String</code>
-                    * [.quote](#configurationDefault.settings.components.QuoteList.buttons.quote) : <code>String</code>
-            * [.DetailsPage](#configurationDefault.settings.components.DetailsPage) : <code>Object</code>
-                * [.options](#configurationDefault.settings.components.DetailsPage.options) : <code>Object</code>
-                    * [.showLargeAvailabilityCalendar](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar) : <code>Boolean</code>
-                    * [.showRatesTable](#configurationDefault.settings.components.DetailsPage.options.showRatesTable) : <code>Boolean</code>
-                    * [.showMap](#configurationDefault.settings.components.DetailsPage.options.showMap) : <code>Boolean</code>
-                    * [.showVirtualTour](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour) : <code>Boolean</code>
-                    * [.promoteVirtualTour](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour) : <code>Boolean</code>
-    * [.realms](#configurationDefault.realms) : <code>Array</code>
+* [`configurationDefault`](#configurationDefault)
+    * [`.settings`](#configurationDefault.settings)
+        * [`.elements`](#configurationDefault.settings.elements)
+            * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
+            * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+        * ~~[`.showCustomCategories`](#configurationDefault.settings.showCustomCategories)~~
+        * [`.folder`](#configurationDefault.settings.folder)
+        * [`.guid`](#configurationDefault.settings.guid)
+        * [`.components`](#configurationDefault.settings.components)
+            * [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
+                * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
+                * [`.channels`](#configurationDefault.settings.components.SearchProvider.channels)
+                * [`.itemDetailsPath`](#configurationDefault.settings.components.SearchProvider.itemDetailsPath)
+                * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
+                * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
+                * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+            * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+                * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+                * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+                    * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
+                    * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
+                    * [`.maxAdults`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults)
+                    * [`.maxChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren)
+                    * [`.dateFormat`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat)
+                    * [`.minStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay)
+                    * [`.maxStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay)
+                    * [`.increment`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment)
+                    * [`.turnDays`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays)
+                    * [`.minAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance)
+                    * [`.maxAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance)
+                    * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
+                    * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
+                    * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+            * [`.Map`](#configurationDefault.settings.components.Map)
+                * [`.id`](#configurationDefault.settings.components.Map.id)
+                * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
+                * [`.options`](#configurationDefault.settings.components.Map.options)
+                    * [`.center`](#configurationDefault.settings.components.Map.options.center)
+                        * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+                        * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+                    * [`.zoom`](#configurationDefault.settings.components.Map.options.zoom)
+                * [`.markerClusterEnable`](#configurationDefault.settings.components.Map.markerClusterEnable)
+                * [`.markerClusterOpts`](#configurationDefault.settings.components.Map.markerClusterOpts)
+                    * [`.gridSize`](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize)
+                    * [`.maxZoom`](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom)
+            * [`.QuoteList`](#configurationDefault.settings.components.QuoteList)
+                * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
+                    * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
+                    * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+            * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
+                * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
+                    * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
+                    * [`.showRatesTable`](#configurationDefault.settings.components.DetailsPage.options.showRatesTable)
+                    * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
+                    * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
+                    * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+    * [`.realms`](#configurationDefault.realms)
+
+
+* * *
 
 <a name="configurationDefault.settings"></a>
 
-### configurationDefault.settings : <code>Object</code>
+# `configurationDefault.settings`
 Configuration Settings
 
 **Kind**: static property of [<code>configurationDefault</code>](#configurationDefault)
+**Properties**
 
-* [.settings](#configurationDefault.settings) : <code>Object</code>
-    * [.elements](#configurationDefault.settings.elements) ⇒ <code>Object</code>
-        * [.AvailContainer](#configurationDefault.settings.elements.AvailContainer) ⇒ <code>String</code>
-        * [.DetailsPageContainer](#configurationDefault.settings.elements.DetailsPageContainer) ⇒ <code>String</code>
-    * [.showCustomCategories](#configurationDefault.settings.showCustomCategories) : <code>Boolean</code>
-    * [.folder](#configurationDefault.settings.folder) : <code>String</code>
-    * [.guid](#configurationDefault.settings.guid) : <code>String</code>
-    * [.components](#configurationDefault.settings.components) : <code>Object</code>
-        * [.SearchProvider](#configurationDefault.settings.components.SearchProvider) : <code>Object</code>
-            * [.endpoint](#configurationDefault.settings.components.SearchProvider.endpoint) : <code>String</code>
-            * [.channels](#configurationDefault.settings.components.SearchProvider.channels) : <code>String</code>
-            * [.itemDetailsPath](#configurationDefault.settings.components.SearchProvider.itemDetailsPath) : <code>String</code>
-            * [.sort](#configurationDefault.settings.components.SearchProvider.sort) : <code>String</code>
-            * [.sortOptions](#configurationDefault.settings.components.SearchProvider.sortOptions) : <code>Array</code>
-            * [.teaserFragment](#configurationDefault.settings.components.SearchProvider.teaserFragment) : <code>String</code>
-        * [.AvailabilitySearchConsumer](#configurationDefault.settings.components.AvailabilitySearchConsumer) : <code>Object</code>
-            * [.spsDomain](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain) : <code>String</code>
-        * [.Map](#configurationDefault.settings.components.Map) : <code>Object</code>
-            * [.id](#configurationDefault.settings.components.Map.id) : <code>String</code>
-            * [.apiKey](#configurationDefault.settings.components.Map.apiKey) : <code>String</code>
-            * [.options](#configurationDefault.settings.components.Map.options) : <code>Object</code>
-                * [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-                    * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-                    * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
-                * [.zoom](#configurationDefault.settings.components.Map.options.zoom) : <code>Number</code>
-            * [.markerClusterEnable](#configurationDefault.settings.components.Map.markerClusterEnable) : <code>Boolean</code>
-            * [.markerClusterOpts](#configurationDefault.settings.components.Map.markerClusterOpts) : <code>Object</code>
-                * [.gridSize](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize) : <code>Number</code>
-                * [.maxZoom](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom) : <code>Number</code>
-        * [.QuoteList](#configurationDefault.settings.components.QuoteList) : <code>Object</code>
-            * [.buttons](#configurationDefault.settings.components.QuoteList.buttons) : <code>Object</code>
-                * [.book](#configurationDefault.settings.components.QuoteList.buttons.book) : <code>String</code>
-                * [.quote](#configurationDefault.settings.components.QuoteList.buttons.quote) : <code>String</code>
-        * [.DetailsPage](#configurationDefault.settings.components.DetailsPage) : <code>Object</code>
-            * [.options](#configurationDefault.settings.components.DetailsPage.options) : <code>Object</code>
-                * [.showLargeAvailabilityCalendar](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar) : <code>Boolean</code>
-                * [.showRatesTable](#configurationDefault.settings.components.DetailsPage.options.showRatesTable) : <code>Boolean</code>
-                * [.showMap](#configurationDefault.settings.components.DetailsPage.options.showMap) : <code>Boolean</code>
-                * [.showVirtualTour](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour) : <code>Boolean</code>
-                * [.promoteVirtualTour](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour) : <code>Boolean</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| settings | <code>Object</code> | Component Settings |
+
+
+* [`.settings`](#configurationDefault.settings)
+    * [`.elements`](#configurationDefault.settings.elements)
+        * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
+        * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+    * ~~[`.showCustomCategories`](#configurationDefault.settings.showCustomCategories)~~
+    * [`.folder`](#configurationDefault.settings.folder)
+    * [`.guid`](#configurationDefault.settings.guid)
+    * [`.components`](#configurationDefault.settings.components)
+        * [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
+            * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
+            * [`.channels`](#configurationDefault.settings.components.SearchProvider.channels)
+            * [`.itemDetailsPath`](#configurationDefault.settings.components.SearchProvider.itemDetailsPath)
+            * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
+            * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
+            * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+        * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+            * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+            * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+                * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
+                * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
+                * [`.maxAdults`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults)
+                * [`.maxChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren)
+                * [`.dateFormat`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat)
+                * [`.minStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay)
+                * [`.maxStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay)
+                * [`.increment`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment)
+                * [`.turnDays`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays)
+                * [`.minAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance)
+                * [`.maxAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance)
+                * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
+                * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
+                * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+        * [`.Map`](#configurationDefault.settings.components.Map)
+            * [`.id`](#configurationDefault.settings.components.Map.id)
+            * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
+            * [`.options`](#configurationDefault.settings.components.Map.options)
+                * [`.center`](#configurationDefault.settings.components.Map.options.center)
+                    * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+                    * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+                * [`.zoom`](#configurationDefault.settings.components.Map.options.zoom)
+            * [`.markerClusterEnable`](#configurationDefault.settings.components.Map.markerClusterEnable)
+            * [`.markerClusterOpts`](#configurationDefault.settings.components.Map.markerClusterOpts)
+                * [`.gridSize`](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize)
+                * [`.maxZoom`](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom)
+        * [`.QuoteList`](#configurationDefault.settings.components.QuoteList)
+            * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
+                * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
+                * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+        * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
+            * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
+                * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
+                * [`.showRatesTable`](#configurationDefault.settings.components.DetailsPage.options.showRatesTable)
+                * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
+                * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
+                * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+
+
+* * *
 
 <a name="configurationDefault.settings.elements"></a>
 
-#### settings.elements ⇒ <code>Object</code>
+## `settings.elements`
 Map container components to DOM elements.
-Entry points into the app
-
-These represent entrypoints for the various
-app elements.
 
 **Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
+**Properties**
 
-* [.elements](#configurationDefault.settings.elements) ⇒ <code>Object</code>
-    * [.AvailContainer](#configurationDefault.settings.elements.AvailContainer) ⇒ <code>String</code>
-    * [.DetailsPageContainer](#configurationDefault.settings.elements.DetailsPageContainer) ⇒ <code>String</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| elements | <code>Object</code> | These represents entry points for the various app elements. |
+
+
+* [`.elements`](#configurationDefault.settings.elements)
+    * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
+    * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+
+
+* * *
 
 <a name="configurationDefault.settings.elements.AvailContainer"></a>
 
-##### elements.AvailContainer ⇒ <code>String</code>
+### `elements.AvailContainer`
+Search Element ID
+
 **Kind**: static property of [<code>elements</code>](#configurationDefault.settings.elements)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| AvailContainer | <code>String</code> | ID of the element to attach the search component. |
+
+
+* * *
+
 <a name="configurationDefault.settings.elements.DetailsPageContainer"></a>
 
-##### elements.DetailsPageContainer ⇒ <code>String</code>
+### `elements.DetailsPageContainer`
+Details Page Element ID
+
 **Kind**: static property of [<code>elements</code>](#configurationDefault.settings.elements)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| DetailsPageContainer | <code>String</code> | ID of the element to attach the details page component. |
+
+
+* * *
+
 <a name="configurationDefault.settings.showCustomCategories"></a>
 
-#### settings.showCustomCategories : <code>Boolean</code>
-Use custom categories, instead of
-categories provided by property management software.
+## ~~`settings.showCustomCategories`~~
+***Deprecated***
+
+Show Custom Categories
+This option is no longer used and will be removed in the future.
 
 **Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| showCustomCategories | <code>Boolean</code> | Use custom categories, instead of  categories provided by the property management software. |
+
+
+* * *
+
 <a name="configurationDefault.settings.folder"></a>
 
-#### settings.folder : <code>String</code>
+## `settings.folder`
 Storage folder name within S3 bucket.
-Should be unique and auto generated per channel.
 
 **Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| folder | <code>String</code> | Auto generated. S3 bucket storage folder. |
+
+
+* * *
+
 <a name="configurationDefault.settings.guid"></a>
 
-#### settings.guid : <code>String</code>
+## `settings.guid`
 Company GUID.
 Entered during creating and editing an organization.
 Will automatically get pulled into options.
 
 **Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| guid | <code>String</code> | Auto generated. Company GUID. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components"></a>
 
-#### settings.components : <code>Object</code>
+## `settings.components`
 Global component options.
 These can be overridden via realms.
 
 **Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
+**Properties**
 
-* [.components](#configurationDefault.settings.components) : <code>Object</code>
-    * [.SearchProvider](#configurationDefault.settings.components.SearchProvider) : <code>Object</code>
-        * [.endpoint](#configurationDefault.settings.components.SearchProvider.endpoint) : <code>String</code>
-        * [.channels](#configurationDefault.settings.components.SearchProvider.channels) : <code>String</code>
-        * [.itemDetailsPath](#configurationDefault.settings.components.SearchProvider.itemDetailsPath) : <code>String</code>
-        * [.sort](#configurationDefault.settings.components.SearchProvider.sort) : <code>String</code>
-        * [.sortOptions](#configurationDefault.settings.components.SearchProvider.sortOptions) : <code>Array</code>
-        * [.teaserFragment](#configurationDefault.settings.components.SearchProvider.teaserFragment) : <code>String</code>
-    * [.AvailabilitySearchConsumer](#configurationDefault.settings.components.AvailabilitySearchConsumer) : <code>Object</code>
-        * [.spsDomain](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain) : <code>String</code>
-    * [.Map](#configurationDefault.settings.components.Map) : <code>Object</code>
-        * [.id](#configurationDefault.settings.components.Map.id) : <code>String</code>
-        * [.apiKey](#configurationDefault.settings.components.Map.apiKey) : <code>String</code>
-        * [.options](#configurationDefault.settings.components.Map.options) : <code>Object</code>
-            * [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-                * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-                * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
-            * [.zoom](#configurationDefault.settings.components.Map.options.zoom) : <code>Number</code>
-        * [.markerClusterEnable](#configurationDefault.settings.components.Map.markerClusterEnable) : <code>Boolean</code>
-        * [.markerClusterOpts](#configurationDefault.settings.components.Map.markerClusterOpts) : <code>Object</code>
-            * [.gridSize](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize) : <code>Number</code>
-            * [.maxZoom](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom) : <code>Number</code>
-    * [.QuoteList](#configurationDefault.settings.components.QuoteList) : <code>Object</code>
-        * [.buttons](#configurationDefault.settings.components.QuoteList.buttons) : <code>Object</code>
-            * [.book](#configurationDefault.settings.components.QuoteList.buttons.book) : <code>String</code>
-            * [.quote](#configurationDefault.settings.components.QuoteList.buttons.quote) : <code>String</code>
-    * [.DetailsPage](#configurationDefault.settings.components.DetailsPage) : <code>Object</code>
-        * [.options](#configurationDefault.settings.components.DetailsPage.options) : <code>Object</code>
-            * [.showLargeAvailabilityCalendar](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar) : <code>Boolean</code>
-            * [.showRatesTable](#configurationDefault.settings.components.DetailsPage.options.showRatesTable) : <code>Boolean</code>
-            * [.showMap](#configurationDefault.settings.components.DetailsPage.options.showMap) : <code>Boolean</code>
-            * [.showVirtualTour](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour) : <code>Boolean</code>
-            * [.promoteVirtualTour](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour) : <code>Boolean</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| components | <code>Object</code> | Options for various components. |
+
+
+* [`.components`](#configurationDefault.settings.components)
+    * [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
+        * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
+        * [`.channels`](#configurationDefault.settings.components.SearchProvider.channels)
+        * [`.itemDetailsPath`](#configurationDefault.settings.components.SearchProvider.itemDetailsPath)
+        * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
+        * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
+        * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+    * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+        * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+        * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+            * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
+            * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
+            * [`.maxAdults`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults)
+            * [`.maxChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren)
+            * [`.dateFormat`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat)
+            * [`.minStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay)
+            * [`.maxStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay)
+            * [`.increment`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment)
+            * [`.turnDays`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays)
+            * [`.minAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance)
+            * [`.maxAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance)
+            * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
+            * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
+            * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+    * [`.Map`](#configurationDefault.settings.components.Map)
+        * [`.id`](#configurationDefault.settings.components.Map.id)
+        * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
+        * [`.options`](#configurationDefault.settings.components.Map.options)
+            * [`.center`](#configurationDefault.settings.components.Map.options.center)
+                * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+                * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+            * [`.zoom`](#configurationDefault.settings.components.Map.options.zoom)
+        * [`.markerClusterEnable`](#configurationDefault.settings.components.Map.markerClusterEnable)
+        * [`.markerClusterOpts`](#configurationDefault.settings.components.Map.markerClusterOpts)
+            * [`.gridSize`](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize)
+            * [`.maxZoom`](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom)
+    * [`.QuoteList`](#configurationDefault.settings.components.QuoteList)
+        * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
+            * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
+            * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+    * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
+        * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
+            * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
+            * [`.showRatesTable`](#configurationDefault.settings.components.DetailsPage.options.showRatesTable)
+            * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
+            * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
+            * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.SearchProvider"></a>
 
-##### components.SearchProvider : <code>Object</code>
-SearchProvider options
+### `components.SearchProvider`
+Search API option
 
 **Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
-**Required**:
+**Properties**
 
-* [.SearchProvider](#configurationDefault.settings.components.SearchProvider) : <code>Object</code>
-    * [.endpoint](#configurationDefault.settings.components.SearchProvider.endpoint) : <code>String</code>
-    * [.channels](#configurationDefault.settings.components.SearchProvider.channels) : <code>String</code>
-    * [.itemDetailsPath](#configurationDefault.settings.components.SearchProvider.itemDetailsPath) : <code>String</code>
-    * [.sort](#configurationDefault.settings.components.SearchProvider.sort) : <code>String</code>
-    * [.sortOptions](#configurationDefault.settings.components.SearchProvider.sortOptions) : <code>Array</code>
-    * [.teaserFragment](#configurationDefault.settings.components.SearchProvider.teaserFragment) : <code>String</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| SearchProvider | <code>Object</code> | SearchProvider component options. |
+
+
+* [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
+    * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
+    * [`.channels`](#configurationDefault.settings.components.SearchProvider.channels)
+    * [`.itemDetailsPath`](#configurationDefault.settings.components.SearchProvider.itemDetailsPath)
+    * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
+    * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
+    * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.SearchProvider.endpoint"></a>
 
-###### SearchProvider.endpoint : <code>String</code>
+#### `SearchProvider.endpoint`
 Search API Endpoint
+Modifying this could break the rental search.
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| endpoint | <code>String</code> | Endpoint for the graphql service. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.SearchProvider.channels"></a>
 
-###### SearchProvider.channels : <code>String</code>
+#### `SearchProvider.channels`
 Channel URL
-Used to search a specific channel
+Used to search a specific channel. This is auto generated,
+but can be overridden at runtime.
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| channel | <code>String</code> | URL for the channel to search. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.SearchProvider.itemDetailsPath"></a>
 
-###### SearchProvider.itemDetailsPath : <code>String</code>
+#### `SearchProvider.itemDetailsPath`
 Item details URL
 Enter url for the items details page.
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| itemDetailsPath | <code>String</code> | Path to the details page. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.SearchProvider.sort"></a>
 
-###### SearchProvider.sort : <code>String</code>
+#### `SearchProvider.sort`
 Default Result Sorting
 
 Default sorting for search result
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Optional**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [sort] | <code>String</code> | Default sorting option. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.SearchProvider.sortOptions"></a>
 
-###### SearchProvider.sortOptions : <code>Array</code>
+#### `SearchProvider.sortOptions`
 Custom Sorting Algorithm.
-Add custom sorting to search results.
+Add custom sorting to search results using runtime overrides.
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Optional**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [sortOptions] | <code>Array</code> | Provide custom sorting options. |
+
+**Example**
+```js
+[
+ {
+   key: "customSortOption",
+   label: "Sort By Ratings",
+   callback: (items, sortOptions) => {
+     return items.reverse();
+   }
+ }
+]
+```
+
+* * *
+
 <a name="configurationDefault.settings.components.SearchProvider.teaserFragment"></a>
 
-###### SearchProvider.teaserFragment : <code>String</code>
+#### `SearchProvider.teaserFragment`
 Teaser Fragment Override
-Create Custom graphql queries for teasers.
+Create Custom graphql queries for teasers. Teaser fragment include fields
+to search results such as beds, bathrooms, occupancy. Override to add custom fields,
+or remove existing ones from the query.
 
 **Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
-**Optional**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [teaserFragment] | <code>String</code> | Graphql query fragment for search teasers. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.AvailabilitySearchConsumer"></a>
 
-##### components.AvailabilitySearchConsumer : <code>Object</code>
-Search Settings
+### `components.AvailabilitySearchConsumer`
+Availability Search API Settings
 
 **Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| AvailabilitySearchConsumer | <code>Object</code> | Availability search component options. |
+
+
+* [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+    * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+    * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+        * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
+        * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
+        * [`.maxAdults`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults)
+        * [`.maxChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren)
+        * [`.dateFormat`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat)
+        * [`.minStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay)
+        * [`.maxStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay)
+        * [`.increment`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment)
+        * [`.turnDays`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays)
+        * [`.minAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance)
+        * [`.maxAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance)
+        * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
+        * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
+        * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+
+
+* * *
+
 <a name="configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain"></a>
 
-###### AvailabilitySearchConsumer.spsDomain : <code>String</code>
+#### `AvailabilitySearchConsumer.spsDomain`
 Secure Payment Server Domain
 
 Enter the URL for the secure payment server.
 
 **Kind**: static property of [<code>AvailabilitySearchConsumer</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| spsDomain | <code>String</code> | Path to the secure payment service. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options"></a>
+
+#### `AvailabilitySearchConsumer.options`
+Options for availability search components.
+
+**Kind**: static property of [<code>AvailabilitySearchConsumer</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| options | <code>Object</code> | Options to tweak availability search. |
+
+
+* [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+    * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
+    * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
+    * [`.maxAdults`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults)
+    * [`.maxChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren)
+    * [`.dateFormat`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat)
+    * [`.minStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay)
+    * [`.maxStay`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay)
+    * [`.increment`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment)
+    * [`.turnDays`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays)
+    * [`.minAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance)
+    * [`.maxAdvance`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance)
+    * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
+    * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
+    * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren"></a>
+
+##### `options.showAdultsChildren`
+Show Adults and Children
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showAdultsChildren] | <code>Boolean</code> | Show the adults and children field with the date search. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex"></a>
+
+##### `options.showFlex`
+Show flexible Search Option
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showFlex] | <code>Boolean</code> | Show flexible search field. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdults"></a>
+
+##### `options.maxAdults`
+Set the maximum allowable adults.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [maxAdults] | <code>Number</code> | Maximum adults allowed. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxChildren"></a>
+
+##### `options.maxChildren`
+Set the maximum allowable children.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [maxChildren] | <code>Number</code> | Maximum children allowed. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.dateFormat"></a>
+
+##### `options.dateFormat`
+Date Format
+Override how dates are displayed in date entry fields and popup datepickers.
+Must be a valid ISO format.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [dateFormat] | <code>String</code> | Availability calendar date format. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.minStay"></a>
+
+##### `options.minStay`
+Minimum Stay
+Enter a number from 1 to 30. Specify the minimum stay length.
+This will restrict the users to selecting date ranges
+of at least the specified number of days in availability searches.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [minStay] | <code>Number</code> | Minimum stay restriction. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxStay"></a>
+
+##### `options.maxStay`
+Maximum Stay
+Enter a number from 1 to 730. Specify the maximum advanced booking.
+This will restrict the users to selecting departure
+dates at most the specified number of days advance.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [maxStay] | <code>Number</code> | Maximum stay restriction. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.increment"></a>
+
+##### `options.increment`
+Next available set of end point.
+Ex. required 7 nights stay.
+Set length of stay.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [increment] | <code>Number</code> | Set length of stay. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.turnDays"></a>
+
+##### `options.turnDays`
+Turn Days
+Choose which days to allow check-ins
+
+1 - Sunday
+2 - Monday
+...
+7 - Saturday
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [turnDays] | <code>Array</code> | Days to allow check-ins. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.minAdvance"></a>
+
+##### `options.minAdvance`
+Minimum Advanced Booking
+Enter a number from 0 to 30. Specify the minimum advanced booking.
+This will restrict the users to selecting arrival dates
+at least the specified number of days advance.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [minAdvance] | <code>Number</code> | Minimum advance stay restriction. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.maxAdvance"></a>
+
+##### `options.maxAdvance`
+Maximum Advanced Booking
+Enter a number from 1 to 730. Specify the maximum advanced booking.
+This will restrict the users to selecting departure dates
+at most the specified number of days advance.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [maxAdvance] | <code>Number</code> | Maximum advance stay restriction. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices"></a>
+
+##### `options.showNightlyPrices`
+Show Nightly Prices
+
+Shows nightly prices in availability calendar.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showNightlyPrices] | <code>Boolean</code> | Shows nightly rates in calendar. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices"></a>
+
+##### `options.showUnavailablePrices`
+Show Prices for Unavailable Dates
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showUnavailablePrices] | <code>Boolean</code> | Shows rates in unavailable dates. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices"></a>
+
+##### `options.requirePrices`
+Required Prices
+
+Dates without prices will be considered unavailable regardless of availability status.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [requirePrices] | <code>Boolean</code> | Only allow dates with prices to be available. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map"></a>
 
-##### components.Map : <code>Object</code>
+### `components.Map`
 Map component options
 
 **Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
-**Required**:
+**Properties**
 
-* [.Map](#configurationDefault.settings.components.Map) : <code>Object</code>
-    * [.id](#configurationDefault.settings.components.Map.id) : <code>String</code>
-    * [.apiKey](#configurationDefault.settings.components.Map.apiKey) : <code>String</code>
-    * [.options](#configurationDefault.settings.components.Map.options) : <code>Object</code>
-        * [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-            * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-            * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
-        * [.zoom](#configurationDefault.settings.components.Map.options.zoom) : <code>Number</code>
-    * [.markerClusterEnable](#configurationDefault.settings.components.Map.markerClusterEnable) : <code>Boolean</code>
-    * [.markerClusterOpts](#configurationDefault.settings.components.Map.markerClusterOpts) : <code>Object</code>
-        * [.gridSize](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize) : <code>Number</code>
-        * [.maxZoom](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom) : <code>Number</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| Map | <code>Object</code> | Search map options. |
+
+
+* [`.Map`](#configurationDefault.settings.components.Map)
+    * [`.id`](#configurationDefault.settings.components.Map.id)
+    * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
+    * [`.options`](#configurationDefault.settings.components.Map.options)
+        * [`.center`](#configurationDefault.settings.components.Map.options.center)
+            * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+            * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+        * [`.zoom`](#configurationDefault.settings.components.Map.options.zoom)
+    * [`.markerClusterEnable`](#configurationDefault.settings.components.Map.markerClusterEnable)
+    * [`.markerClusterOpts`](#configurationDefault.settings.components.Map.markerClusterOpts)
+        * [`.gridSize`](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize)
+        * [`.maxZoom`](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.Map.id"></a>
 
-###### Map.id : <code>String</code>
+#### `Map.id`
 Map element ID
 Enter ID to attach to the map element.
 
 **Kind**: static property of [<code>Map</code>](#configurationDefault.settings.components.Map)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| id | <code>String</code> | Element ID to attach map to. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.apiKey"></a>
 
-###### Map.apiKey : <code>String</code>
+#### `Map.apiKey`
 Google Maps api key
 
 **Kind**: static property of [<code>Map</code>](#configurationDefault.settings.components.Map)
-**Required**:
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| apiKey | <code>String</code> | Google maps API key. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.options"></a>
 
-###### Map.options : <code>Object</code>
+#### `Map.options`
 Map configuration
 
 **Kind**: static property of [<code>Map</code>](#configurationDefault.settings.components.Map)
+**Properties**
 
-* [.options](#configurationDefault.settings.components.Map.options) : <code>Object</code>
-    * [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-        * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-        * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
-    * [.zoom](#configurationDefault.settings.components.Map.options.zoom) : <code>Number</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| options | <code>Object</code> | Map api settings. |
+
+
+* [`.options`](#configurationDefault.settings.components.Map.options)
+    * [`.center`](#configurationDefault.settings.components.Map.options.center)
+        * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+        * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+    * [`.zoom`](#configurationDefault.settings.components.Map.options.zoom)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.Map.options.center"></a>
 
-####### options.center : <code>Object</code>
+##### `options.center`
 Default location to center the map.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.Map.options)
+**Properties**
 
-* [.center](#configurationDefault.settings.components.Map.options.center) : <code>Object</code>
-    * [.lat](#configurationDefault.settings.components.Map.options.center.lat) : <code>Number</code>
-    * [.lng](#configurationDefault.settings.components.Map.options.center.lng) : <code>Number</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| [center] | <code>Object</code> | Default location to center the map. |
+
+
+* [`.center`](#configurationDefault.settings.components.Map.options.center)
+    * [`.lat`](#configurationDefault.settings.components.Map.options.center.lat)
+    * [`.lng`](#configurationDefault.settings.components.Map.options.center.lng)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.Map.options.center.lat"></a>
 
-######## center.lat : <code>Number</code>
-Lattitude for center location
+###### `center.lat`
+Latitude for center location
 
 **Kind**: static property of [<code>center</code>](#configurationDefault.settings.components.Map.options.center)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| lat | <code>Number</code> | Latitude for center point. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.options.center.lng"></a>
 
-######## center.lng : <code>Number</code>
+###### `center.lng`
 Longitude for center location
 
 **Kind**: static property of [<code>center</code>](#configurationDefault.settings.components.Map.options.center)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| lng | <code>Number</code> | Longitude for center point. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.options.zoom"></a>
 
-####### options.zoom : <code>Number</code>
+##### `options.zoom`
 Default map zoom
 The initial resolution at which to display the map is set by the zoom property,
 where zoom 0 corresponds to a map of the Earth fully zoomed out,
@@ -348,145 +901,297 @@ and larger zoom levels zoom in at a higher resolution.
 Specify zoom level as an integer.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.Map.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| zoom | <code>Number</code> | Default map zoom. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.markerClusterEnable"></a>
 
-###### Map.markerClusterEnable : <code>Boolean</code>
+#### `Map.markerClusterEnable`
 Enable Marker Clustering
 
 Group together map markers that are close to each other.
 
 **Kind**: static property of [<code>Map</code>](#configurationDefault.settings.components.Map)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [markerClusterEnable] | <code>Boolean</code> | Group map markers that are close together. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.markerClusterOpts"></a>
 
-###### Map.markerClusterOpts : <code>Object</code>
+#### `Map.markerClusterOpts`
 Options for marker cluster
 
 **Kind**: static property of [<code>Map</code>](#configurationDefault.settings.components.Map)
+**Properties**
 
-* [.markerClusterOpts](#configurationDefault.settings.components.Map.markerClusterOpts) : <code>Object</code>
-    * [.gridSize](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize) : <code>Number</code>
-    * [.maxZoom](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom) : <code>Number</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| [markerClusterOpts] | <code>Object</code> | Options for marker clustering. |
+
+
+* [`.markerClusterOpts`](#configurationDefault.settings.components.Map.markerClusterOpts)
+    * [`.gridSize`](#configurationDefault.settings.components.Map.markerClusterOpts.gridSize)
+    * [`.maxZoom`](#configurationDefault.settings.components.Map.markerClusterOpts.maxZoom)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.Map.markerClusterOpts.gridSize"></a>
 
-####### markerClusterOpts.gridSize : <code>Number</code>
+##### `markerClusterOpts.gridSize`
 Cluster Grid Size
 
 The grid size of a cluster in pixels. The grid is a square.
 Markers within the grid will be grouped together.
 
 **Kind**: static property of [<code>markerClusterOpts</code>](#configurationDefault.settings.components.Map.markerClusterOpts)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [gridSize] | <code>Number</code> | Area which to group together markers. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map.markerClusterOpts.maxZoom"></a>
 
-####### markerClusterOpts.maxZoom : <code>Number</code>
+##### `markerClusterOpts.maxZoom`
 Max Zoom Level for Clustering
 
 The maximum zoom level at which clustering is enabled.
 
 **Kind**: static property of [<code>markerClusterOpts</code>](#configurationDefault.settings.components.Map.markerClusterOpts)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [maxZoom] | <code>Number</code> | Max zoom level to allow clustering. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.QuoteList"></a>
 
-##### components.QuoteList : <code>Object</code>
+### `components.QuoteList`
 QuoteList component options
 
 **Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
+**Properties**
 
-* [.QuoteList](#configurationDefault.settings.components.QuoteList) : <code>Object</code>
-    * [.buttons](#configurationDefault.settings.components.QuoteList.buttons) : <code>Object</code>
-        * [.book](#configurationDefault.settings.components.QuoteList.buttons.book) : <code>String</code>
-        * [.quote](#configurationDefault.settings.components.QuoteList.buttons.quote) : <code>String</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| QuoteList | <code>Object</code> | Quote API options. |
+
+
+* [`.QuoteList`](#configurationDefault.settings.components.QuoteList)
+    * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
+        * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
+        * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.QuoteList.buttons"></a>
 
-###### QuoteList.buttons : <code>Object</code>
+#### `QuoteList.buttons`
 Set labels for book now and detailed quote buttons
 
 **Kind**: static property of [<code>QuoteList</code>](#configurationDefault.settings.components.QuoteList)
-**Required**:
+**Properties**
 
-* [.buttons](#configurationDefault.settings.components.QuoteList.buttons) : <code>Object</code>
-    * [.book](#configurationDefault.settings.components.QuoteList.buttons.book) : <code>String</code>
-    * [.quote](#configurationDefault.settings.components.QuoteList.buttons.quote) : <code>String</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| button | <code>Object</code> | Quote button options. |
+
+
+* [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
+    * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
+    * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.QuoteList.buttons.book"></a>
 
-####### buttons.book : <code>String</code>
+##### `buttons.book`
 Book now button label
 
 **Kind**: static property of [<code>buttons</code>](#configurationDefault.settings.components.QuoteList.buttons)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| book | <code>String</code> | Book now button label. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.QuoteList.buttons.quote"></a>
 
-####### buttons.quote : <code>String</code>
+##### `buttons.quote`
 Details quote button lable
 
 **Kind**: static property of [<code>buttons</code>](#configurationDefault.settings.components.QuoteList.buttons)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| quote | <code>String</code> | Detailed quote button label. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage"></a>
 
-##### components.DetailsPage : <code>Object</code>
+### `components.DetailsPage`
 Details Page component options
 
 **Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
+**Properties**
 
-* [.DetailsPage](#configurationDefault.settings.components.DetailsPage) : <code>Object</code>
-    * [.options](#configurationDefault.settings.components.DetailsPage.options) : <code>Object</code>
-        * [.showLargeAvailabilityCalendar](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar) : <code>Boolean</code>
-        * [.showRatesTable](#configurationDefault.settings.components.DetailsPage.options.showRatesTable) : <code>Boolean</code>
-        * [.showMap](#configurationDefault.settings.components.DetailsPage.options.showMap) : <code>Boolean</code>
-        * [.showVirtualTour](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour) : <code>Boolean</code>
-        * [.promoteVirtualTour](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour) : <code>Boolean</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| DetailsPage | <code>Object</code> | Details page settings. |
+
+
+* [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
+    * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
+        * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
+        * [`.showRatesTable`](#configurationDefault.settings.components.DetailsPage.options.showRatesTable)
+        * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
+        * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
+        * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.DetailsPage.options"></a>
 
-###### DetailsPage.options : <code>Object</code>
+#### `DetailsPage.options`
 Details page options
 
 **Kind**: static property of [<code>DetailsPage</code>](#configurationDefault.settings.components.DetailsPage)
+**Properties**
 
-* [.options](#configurationDefault.settings.components.DetailsPage.options) : <code>Object</code>
-    * [.showLargeAvailabilityCalendar](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar) : <code>Boolean</code>
-    * [.showRatesTable](#configurationDefault.settings.components.DetailsPage.options.showRatesTable) : <code>Boolean</code>
-    * [.showMap](#configurationDefault.settings.components.DetailsPage.options.showMap) : <code>Boolean</code>
-    * [.showVirtualTour](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour) : <code>Boolean</code>
-    * [.promoteVirtualTour](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour) : <code>Boolean</code>
+| Name | Type | Description |
+| --- | --- | --- |
+| options | <code>Object</code> | Options for the details page component. |
+
+
+* [`.options`](#configurationDefault.settings.components.DetailsPage.options)
+    * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
+    * [`.showRatesTable`](#configurationDefault.settings.components.DetailsPage.options.showRatesTable)
+    * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
+    * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
+    * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+
+
+* * *
 
 <a name="configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar"></a>
 
-####### options.showLargeAvailabilityCalendar : <code>Boolean</code>
+##### `options.showLargeAvailabilityCalendar`
 Show Large Calendar
 Hide or show in page availability calendar.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showLargeAvailabilityCalendar] | <code>Boolean</code> | Show the large availability calendar within details page content. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage.options.showRatesTable"></a>
 
-####### options.showRatesTable : <code>Boolean</code>
+##### `options.showRatesTable`
 Show Rates Table
 Hide or show the rates table.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showRatesTable] | <code>Boolean</code> | Show rates table. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage.options.showMap"></a>
 
-####### options.showMap : <code>Boolean</code>
+##### `options.showMap`
 Show Map
 Hide or show the property location on a map.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showMap] | <code>Boolean</code> | Show property map. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage.options.showVirtualTour"></a>
 
-####### options.showVirtualTour : <code>Boolean</code>
+##### `options.showVirtualTour`
 Show Virtual Tour
 If available, show virtual tour on the details page.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showVirtualTour] | <code>Boolean</code> | Show virtual tour. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour"></a>
 
-####### options.promoteVirtualTour : <code>Boolean</code>
+##### `options.promoteVirtualTour`
 Promote Virtual Tour
 Show the virtual tour within the property slideshow.
 
 **Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [promoteVirtualTour] | <code>Boolean</code> | Promote virtual tour to hero slideshow. |
+
+
+* * *
+
 <a name="configurationDefault.realms"></a>
 
-### configurationDefault.realms : <code>Array</code>
+# `configurationDefault.realms`
 Realms to override default search configuration
 
 **Kind**: static property of [<code>configurationDefault</code>](#configurationDefault)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| reals | <code>Array</code> | Override settings using custom realms |
+
+
+* * *
+
