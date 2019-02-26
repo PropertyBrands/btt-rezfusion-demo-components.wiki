@@ -2,7 +2,7 @@
 
 Search result queries can be customized to add modify fields that are returned with our search results. This query can be modified in the admin dashboard, or via [runtime options override](override-components).
 
-All queries are done via graphql. The example query below will return the property id, bedrooms, and bathrooms.
+All queries are done via graphql. The example query below will return the property id, bedrooms, and bathrooms. Custom teaser fragments can be used to remove un-wanted fields, such as occupancy. Or it can be used to add additional fields to the search results, which can then be used to create a [custom sorting option](custom-sorting), for instance.
 
 ```
 results {

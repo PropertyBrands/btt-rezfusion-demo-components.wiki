@@ -50,6 +50,8 @@ The custom sort option requires three properties, `key`, `label`, and `callback`
 }
 ```
 
+Custom sorting callbacks can be used in conjuction with [custom field queries](custom-teaser-fragment), to sort by additional fields.
+
 ### Setting Default Sorting Option
 
 Default sorting option can be set by providing a sorting Optoin `key` to `settings.components.SearchProvider.sort`.
