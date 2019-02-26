@@ -79,3 +79,29 @@ The custom sort option requires three properties, `key`, `label`, and `callback`
   }
 }
 ```
+
+### Setting Default Sorting Option
+
+Default sorting option can be set by providing a sorting Optoin `key` to `settings.components.SearchProvider.sort`.
+
+Example:
+
+```javascript
+window.REZFUSION_COMPONENTS_CONF = {
+  settings: {
+    components: {
+      SearchProvider: {
+        // Provide the key to set as default sorting option.
+        sort: 'customSortName',
+        sortOptions: [
+          {
+            // Can use a custom sorting option key if provided.
+            key: 'customSortName',
+            ...
+          }
+        ],
+      }
+    }
+  }
+}
+```
