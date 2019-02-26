@@ -1,6 +1,6 @@
 # Rezfusion Components Developer Documentation
 
-- Component installtion
+- [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
 - Pre-filling Availability Forms - Jacob
 - Pre-filling Range Filters - Ethan
 - Pre-filling Category Filters - Ethan
