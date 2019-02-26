@@ -75,5 +75,3 @@ window.REZFUSION_COMPONENTS_CONF = {
   }
 }
 ```
-
----
