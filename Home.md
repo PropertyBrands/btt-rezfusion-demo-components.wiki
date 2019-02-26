@@ -6,7 +6,7 @@
 - Pre-filling Category Filters - Ethan
 - [Overriding Component options at run time](override-components) - Tan/Ethan
   - [Component Options - WIP](component-options)
-  - [Providing custom sort callbacks](override-components#custom-sort-callbacks)
+  - [Providing custom sort callbacks](custom-sorting)
   - Building Landing pages (Ethan)
   - @todo - Realms - advanced topic
 - CSS classes Jacob
