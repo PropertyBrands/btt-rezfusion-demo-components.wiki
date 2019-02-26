@@ -1,6 +1,6 @@
 # Rezfusion Components Developer Documentation
 
-- 
+- Component installtion
 - Pre-filling Availability Forms - Jacob
 - Pre-filling Range Filters - Ethan
 - Pre-filling Category Filters - Ethan
