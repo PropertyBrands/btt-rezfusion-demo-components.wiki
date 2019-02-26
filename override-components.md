@@ -36,8 +36,6 @@ window.REZFUSION_COMPONENTS_CONF = {
 };
 ```
 
----
-
 ## Faq and troubleshooting
 
 ### My override options are not working.
