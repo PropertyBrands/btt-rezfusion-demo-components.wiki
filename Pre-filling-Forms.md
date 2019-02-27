@@ -4,7 +4,8 @@ Full documentation for all parameters and the types of values they accept by exp
 
 ## Availability Parameters
 
-`availFilter` is the query parameter used to fill out availability data.
+`availFilter` is the query parameter used to fill out availability data. Date based components accept only ISO-8601 international standard dates (YYYY-MM-DD) for programmatic inputs. The display format for dates may be localized, but inputs must be ISO-8601 date only format.
+
 
 ```javascript
 const availParams = {
