@@ -1,11 +1,10 @@
-Component search forms can be pre-filled using query parameters. Each query parameter accepts a JSON encoded string easing the implementation of deeply nested parameters for developers.
+Component search forms can be pre-filled using query parameters. Each query parameter accepts a JSON encoded string, easing the implementation of deeply nested parameters.
 
 Full documentation for all parameters and the types of values they accept can be found by exploring the "Docs" link found in the upper right hand column of the [Rezfusion Blueprint service](https://blueprint.rezfusion.com). Examples of common query use cases are below. All code samples are in modern JavaScript.
 
 ## Availability Parameters
 
 `availFilter` is the query parameter used to fill out availability data. Date based components accept only ISO-8601 international standard dates (YYYY-MM-DD) for programmatic inputs. The display format for dates may be localized, but inputs must be ISO-8601 date only format.
-
 
 ```javascript
 const availParams = {
@@ -45,7 +44,7 @@ const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFil
 
 ## Range Parameters
 
-`bedsFilter`, `bathsFilter`, and `occFilter` all support the same structure for querying by a range. The are all pre-filled individually, but the data structure is the same. Normally, integers are used, but floats will be accepted by any range input.
+`bedsFilter`, `bathsFilter`, and `occFilter` all support the same structure for querying by a range. They are all pre-filled individually, but the data structure is the same. Normally, integers are used, but floats will be accepted by any range input.
 
 ```javascript
 const rangeFilter = {
