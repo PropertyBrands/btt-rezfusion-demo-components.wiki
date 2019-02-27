@@ -18,6 +18,7 @@ window.REZFUSION_COMPONENTS_CONF = {
             callback: (items, sortOptions) => {
               // Do custom sorting here
               alert('Custom Sort. Reversing Items');
+              // Return the sorted items.
               return items.reverse();
             },
           }
@@ -45,16 +46,17 @@ The custom sort option requires three properties, `key`, `label`, and `callback`
   callback: (items, sortOptions) => {
     // Do custom sorting here
     alert('Custom Sort. Reversing Items');
+    // Return the sorted items.
     return items.reverse();
   }
 }
 ```
 
-Custom sorting callbacks can be used in conjuction with [custom field queries](custom-teaser-fragment), to sort by additional fields.
+Custom sorting callbacks can be used in conjunction with [custom field queries](custom-teaser-fragment), to sort by additional fields.
 
 ### Setting Default Sorting Option
 
-Default sorting option can be set by providing a sorting Optoin `key` to `settings.components.SearchProvider.sort`.
+Default sorting option can be set by providing a sorting Option `key` to `settings.components.SearchProvider.sort`.
 
 Example:
 
