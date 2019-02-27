@@ -21,7 +21,7 @@ const availParamQueryString = "availFilter=" + JSON.stringify(availParams);
 
 ## Category Parameters
 
-`categoryFilter` is the query parameter used to fill in category search filters. The values used here would be obtained via the Blueprint service. Category filters support any number of filters. So we use an array to 
+`categoryFilter` is the query parameter used to fill in category search filters. The values used here would be obtained via the Blueprint service. Category filters support 1 or many filters.
 
 ```javascript
 const categoryFilters = {
