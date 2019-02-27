@@ -12,7 +12,7 @@ const availParams = {
   end: '2019-12-05',
   adult: 1,
   child: 0,
-  flex_type: 'D', // stands for days, could also be `W` for weeks
+  flex_type: 'D', // stands for days, could also be "W" for weeks
   flex: 3
 };
 
