@@ -1,9 +1,7 @@
 # Rezfusion Components Developer Documentation
 
 - [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
-- Pre-filling Availability Forms - Jacob
-- Pre-filling Range Filters - Ethan
-- Pre-filling Category Filters - Ethan
+- Pre-filling Form Components and Searches
 - [Component Options](component-options)
 - [Overriding Component Options at Run Time](override-components)
   - [Providing Custom Sort Callbacks](custom-sorting)
