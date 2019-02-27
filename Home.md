@@ -1,7 +1,7 @@
 # Rezfusion Components Developer Documentation
 
 - [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
-- Pre-filling Form Components and Searches
+- [Pre-filling Form Components and Searches](https://github.com/bluetent/rezfusion-demo-components/wiki/Pre-filling-Forms)
 - [Component Options](component-options)
 - [Overriding Component Options at Run Time](override-components)
   - [Providing Custom Sort Callbacks](custom-sorting)
