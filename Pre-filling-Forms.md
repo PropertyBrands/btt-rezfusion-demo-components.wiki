@@ -16,7 +16,8 @@ const availParams = {
   flex: 3
 };
 
-const availParamQueryString = "availFilter=" + JSON.stringify(availParams);```
+const availParamQueryString = "availFilter=" + JSON.stringify(availParams);
+```
 
 ## Category Parameters
 
@@ -38,4 +39,5 @@ const categoryFilters = {
   ]
 }
 
-const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFilters);```
+const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFilters);
+```
