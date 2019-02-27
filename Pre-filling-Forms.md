@@ -6,7 +6,7 @@ Full documentation for all parameters and the types of values they accept by exp
 
 `availFilter` is the query parameter used to fill out availability data.
 
-`
+```
 const availParams = {
   begin: '2019-12-01',
   end: '2019-12-05',
@@ -16,8 +16,7 @@ const availParams = {
   flex: 3
 };
 
-const availParamQueryString = "availFilter=" + JSON.stringify(availParams);
-`
+const availParamQueryString = "availFilter=" + JSON.stringify(availParams);```
 
 ## Category Parameters
 
