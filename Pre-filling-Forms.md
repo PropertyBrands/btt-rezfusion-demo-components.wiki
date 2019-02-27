@@ -6,8 +6,7 @@ Full documentation for all parameters and the types of values they accept by exp
 
 `availFilter` is the query parameter used to fill out availability data.
 
-```
-const availParams = {
+`const availParams = {
   begin: '2019-12-01',
   end: '2019-12-05',
   adult: 1,
@@ -16,14 +15,13 @@ const availParams = {
   flex: 3
 };
 
-const availParamQueryString = "availFilter=" + JSON.stringify(availParams);```
+const availParamQueryString = "availFilter=" + JSON.stringify(availParams);`
 
 ## Category Parameters
 
 `categoryFilter` is the query parameter used to fill in category search filters. The values used here would be obtained via the Blueprint service. Category filters support any number of filters. So we use an array to 
 
-`
-const categoryFilters = {
+`const categoryFilters = {
   categories: [
     {
       cat_id: 1,
@@ -38,5 +36,4 @@ const categoryFilters = {
   ]
 }
 
-const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFilters);
-`
+const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFilters);`
