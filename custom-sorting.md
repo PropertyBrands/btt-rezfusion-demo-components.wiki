@@ -12,6 +12,7 @@ window.REZFUSION_COMPONENTS_CONF = {
     components: {
       SearchProvider: {
         sortOptions: [
+          // Add one or more custom sorting option
           {
             key: 'customSortName',
             label: 'Sort By Rating (ascending)',
@@ -21,6 +22,10 @@ window.REZFUSION_COMPONENTS_CONF = {
               // Return the sorted items.
               return items.reverse();
             },
+          },
+          {
+            key: 'anotherCustomSort',
+            ...
           }
         ],
       }
@@ -56,7 +61,7 @@ Custom sorting callbacks can be used in conjunction with [custom field queries](
 
 ### Setting Default Sorting Option
 
-Default sorting option can be set by providing a sorting Option `key` to `settings.components.SearchProvider.sort`.
+Default sorting option can be set by providing a sorting option `key` to `settings.components.SearchProvider.sort`.
 
 Example:
 

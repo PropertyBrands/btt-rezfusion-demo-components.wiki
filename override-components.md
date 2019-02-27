@@ -30,7 +30,10 @@ Example:
 window.REZFUSION_COMPONENTS_CONF = {
   // Custom component options
   settings: {
-    ...
+    elements: {
+      // Overriding settings.elements.AvailContainer option
+      AvailContainer: 'customappcontainer'
+    }
   },
   realms: []
 };
@@ -43,11 +46,18 @@ window.REZFUSION_COMPONENTS_CONF = {
 Make sure your overrides follow the exact shape as found in the [component options documentation](component-options). Make sure that `settings` or `realms` (if you use them) are at the top level of the override object as seen below:
 
 ```javascript
+// Override options
 window.REZFUSION_COMPONENTS_CONF = {
-  // Custom component options
+  // Settings key
   settings: {
-    ...
+    elements: {
+      AvailContainer: 'app'
+    },
+    components: {
+      ...
+    }
   },
+  // Realms key
   realms: []
 };
 ```
