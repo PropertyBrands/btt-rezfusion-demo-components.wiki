@@ -37,7 +37,27 @@ const categoryFilters = {
       values: [9, 10]
     }
   ]
-}
+};
 
 const categoryFilterQueryString = "categoryFilter=" + JSON.stringify(categoryFilters);
+```
+
+## Range Parameters
+
+`bedsFilter`, `bathsFilter`, and `occFilter` all support the same structure for querying by a range. The are all pre-filled individually, but the data structure is the same. Normally, integers are used, but floats will be accepted by any range input.
+
+```javascript
+const rangeFilter = {
+  min: 1,
+  max: 5,
+};
+
+// Filtering by Beds
+const bedFilterQueryString = "bedsFilter=" + JSON.stringify(rangeFilter);
+
+// Filtering by Baths
+const bathFilterQueryString = "bathsFilter=" + JSON.stringify(rangeFilter);
+
+// Filtering by occupancy
+const occupancyFilterQueryString = "occFilter=" + JSON.stringify(rangeFilter);
 ```
