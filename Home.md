@@ -1,9 +1,7 @@
-# Rezfusion Components Developer Documentation
+Managing Rezfusion Hub Components. Developer docs.
 
 - [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
-- Pre-filling Availability Forms - Jacob
-- Pre-filling Range Filters - Ethan
-- Pre-filling Category Filters - Ethan
+- [Pre-filling Form Components and Searches](https://github.com/bluetent/rezfusion-demo-components/wiki/Pre-filling-Forms)
 - [Component Options](component-options)
 - [Overriding Component Options at Run Time](override-components)
   - [Providing Custom Sort Callbacks](custom-sorting)
