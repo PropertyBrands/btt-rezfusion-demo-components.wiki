@@ -2,7 +2,7 @@
 
 ## Component Options
 
-View all component options [here](component-options)
+View all component options [here](component-options).
 
 
 ## Custom Component Options
