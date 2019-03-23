@@ -50,3 +50,20 @@
     - footer
       - `bt-clear-filters`
       - `bt-modal-toggle bt-modal-toggle--filters bt-modal-toggle--close`
+
+# Details Page
+- `bt-details`
+  - `bt-details-wrapper`
+    - `bt-details__content-left`
+      - `bt-details__heading`
+      - `bt-details__info`
+        - ...
+      - `bt-details__info`
+        - ...
+      - `bt-details__tour`
+        - ...
+      - `bt-details__[category name]`
+        - ...
+      - `bt-details__avail-calendar`
+        - ...
+    - `bt-details__content-right`
