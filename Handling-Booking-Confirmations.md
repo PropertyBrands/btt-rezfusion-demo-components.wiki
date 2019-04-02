@@ -4,7 +4,7 @@ Each channel may configure a page to host the screen users are redirected to aft
 
 ### How it Works
 
-The confirmation page component will automatically fetch booking information for the users last booking when an `oid` query parameter is present. This parameter is a shared secret between the users browser, and a session identifier on the SPS PCI payment service. The confirmation page will only be visible to the user who made the booking for up to a week.
+The confirmation page component will automatically fetch booking a booking when an `oid` query parameter is present. This parameter is a shared secret between the users browser, and a session identifier on the SPS PCI payment service. The confirmation page will only be visible to the user who made the booking. It will only be available one week.
 
 ### Tracking conversions
 
