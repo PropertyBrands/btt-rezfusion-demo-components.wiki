@@ -19,7 +19,7 @@ Lastly, Bluetent must configure the appropriate CORS Referrers for you inside th
 
 The confirmation page component will automatically fetch booking a booking when an `oid` query parameter is present. This parameter is a shared secret between the users browser, and a session identifier on the SPS PCI payment service. The confirmation page will only be visible to the user who made the booking. It will only be available one week.
 
-### Tracking conversions
+### Tracking conversions with Google Tag Manager
 
 When a Rezfusion Hub booking confirmation component mounts and successfully fetches order data. It pushes information into the `dataLayer`. The `dataLayer` is a global variable attached to the `window` object in the browser. The booking component pushes information in the form of:
 
@@ -93,25 +93,6 @@ When a Rezfusion Hub booking confirmation component mounts and successfully fetc
         "id": "Trails End"
       },
       {
-        "name": "Cleaning Fee",
-        "description": null,
-        "base": 150,
-        "tax": 0,
-        "total": 150,
-        "savings": null,
-        "savings_tax": null,
-        "savings_total": null,
-        "option": 0,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
-        "engine": "weblink",
-        "source": "DV12",
-        "category": null,
-        "id": null
-      },
-      {
         "name": "Housekeeping 5 Bedroom",
         "description": null,
         "base": 80,
@@ -136,25 +117,6 @@ When a Rezfusion Hub booking confirmation component mounts and successfully fetc
         "base": 40,
         "tax": 0,
         "total": 40,
-        "savings": null,
-        "savings_tax": null,
-        "savings_total": null,
-        "option": 0,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
-        "engine": "weblink",
-        "source": "DV12",
-        "category": null,
-        "id": null
-      },
-      {
-        "name": "Reservation Fee",
-        "description": null,
-        "base": 51,
-        "tax": 0,
-        "total": 51,
         "savings": null,
         "savings_tax": null,
         "savings_total": null,
