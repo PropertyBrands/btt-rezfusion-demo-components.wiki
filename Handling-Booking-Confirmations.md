@@ -21,7 +21,11 @@ The confirmation page component will automatically fetch booking a booking when 
 
 ### Tracking conversions with Google Tag Manager
 
-When a Rezfusion Hub booking confirmation component mounts and successfully fetches order data. It pushes information into the `dataLayer`. The `dataLayer` is a global variable attached to the `window` object in the browser. The booking component pushes information in the form of:
+When a Rezfusion Hub booking confirmation component mounts and successfully fetches order data. It pushes information into the `dataLayer`. The `dataLayer` is a global variable attached to the `window` object in the browser. Rezfusion Hub will automatically use the variable name `dataLayer`, but this value may be configured per channel in the event a host application is using something besides `dataLayer`.
+
+#### `dataLayer` Values
+
+The booking component pushes information in the form of:
 
 ```
 {
@@ -209,3 +213,7 @@ When a Rezfusion Hub booking confirmation component mounts and successfully fetc
   }
 }
 ```
+### Tag Manager Resources
+
+ - https://developers.google.com/tag-manager/devguide
+ - https://support.google.com/tagmanager/answer/6107169?hl=en
