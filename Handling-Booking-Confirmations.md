@@ -1,6 +1,19 @@
-Each channel may configure a page to host the screen users are redirected to after performing a successful booking. Installation is the same as other the Rezfusion components. Simply add the following HTML element on a page where the Hub script source is included:
+Each channel may configure a page to host the screen users are redirected to after performing a successful booking. 
+
+### Installation
+
+Installation is the same as other the Rezfusion components. Simply add the following HTML element on a page where the Hub script source is included:
 
 `<div id="booking-confirmation"></div>`
+
+To enable confirmation page functionality log into Hub, and select the channel you'd like to administer. Once you are managing the proper channel. There are 2 fields to configure:
+
+ - Booking Confirmation Element
+ - SPS Confirmation Page URL
+
+The SPS confirmation page URL should be a full path with the domain and protocol.
+
+Lastly, Bluetent must configure the appropriate CORS Referrers for you inside the SPS PCI payment system. This value is the list of domains that should be allowed to fetch booking data. Please contact us as https://support.bluetent.com to have this value configured.
 
 ### How it Works
 
