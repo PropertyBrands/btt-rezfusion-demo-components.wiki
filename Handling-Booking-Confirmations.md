@@ -29,141 +29,119 @@ The booking component pushes information in the form of:
 
 ```
 {
-  "event": "hub.ecom.conf",
+ "event": "hub.ecom.conf",
   "order": {
     "items": [
       {
         "itemInfo": {
           "engine": "weblink",
           "source": "DV12",
-          "ID": "Trails End",
-          "name": "Trails End",
           "type": 8,
-          "price": 4223.5,
-          "tax": null,
-          "currency": "USD",
-          "savings": null,
+          "ID": "Unit A",
+          "name": "Lockoff A",
           "params": {
             "rcav": {
-              "begin": "2019-04-13",
-              "end": "2019-04-20",
+              "begin": "2019-05-18",
+              "end": "2019-05-25",
               "adult": 1,
               "child": 0,
               "IDs": {
                 "8": [
-                  "Trails End"
+                  "Unit A"
                 ]
               }
             }
           },
-          "displayName": null,
-          "displayDetail": null,
-          "quantityOptions": null,
-          "dateOptions": null
+          "price": 5653.5,
+          "currency": "USD",
+          "savings": null
         },
-        "params": [
-          {
-            "begin": "2019-04-13",
-            "end": "2019-04-20",
+        "params": {
+          "rcav": {
+            "begin": "2019-05-18",
+            "end": "2019-05-25",
             "adult": "1",
             "child": "0",
             "IDs": {
               "8": [
-                "Trails End"
+                "Unit A"
               ]
             }
           }
-        ]
+        }
       }
     ],
     "charges": [
       {
-        "name": "Trails End",
-        "description": null,
-        "base": 3500,
-        "tax": 402.5,
-        "total": 3902.5,
-        "savings": null,
-        "savings_tax": null,
-        "savings_total": null,
-        "option": 0,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
+        "id": "Unit A",
         "engine": "weblink",
         "source": "DV12",
+        "name": "Lockoff A",
+        "base": 4900,
+        "tax": 563.5,
+        "total": 5463.5,
+        "currency": "USD",
+        "option": 0,
         "category": "Lodging",
-        "id": "Trails End"
-      },
-      {
-        "name": "Housekeeping 5 Bedroom",
-        "description": null,
-        "base": 80,
-        "tax": 0,
-        "total": 80,
         "savings": null,
         "savings_tax": null,
-        "savings_total": null,
-        "option": 0,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
-        "engine": "weblink",
-        "source": "DV12",
-        "category": null,
-        "id": null
+        "savings_total": null
       },
       {
+        "id": null,
+        "engine": "weblink",
+        "source": "DV12",
+        "name": "Cleaning Fee",
+        "base": 150,
+        "tax": 0,
+        "total": 150,
+        "currency": "USD",
+        "option": 0,
+        "category": null,
+        "savings": null,
+        "savings_tax": null,
+        "savings_total": null
+      },
+      {
+        "id": null,
+        "engine": "weblink",
+        "source": "DV12",
         "name": "Linen service Charge",
-        "description": null,
         "base": 40,
         "tax": 0,
         "total": 40,
+        "currency": "USD",
+        "option": 0,
+        "category": null,
         "savings": null,
         "savings_tax": null,
-        "savings_total": null,
-        "option": 0,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
-        "engine": "weblink",
-        "source": "DV12",
-        "category": null,
-        "id": null
+        "savings_total": null
       },
       {
-        "name": "Travel Insurance",
-        "description": null,
-        "base": 274.53,
-        "tax": 0,
-        "total": 274.53,
-        "savings": null,
-        "savings_tax": null,
-        "savings_total": null,
-        "option": 8,
-        "refundable": null,
-        "declined": null,
-        "accepted": null,
-        "currency": "USD",
         "engine": "weblink",
         "source": "DV12",
-        "category": null,
-        "id": null
+        "name": "Travel Insurance",
+        "base": 367.48,
+        "tax": 0,
+        "total": 367.48,
+        "option": 8,
+        "currency": "USD"
       }
     ],
     "scheduledPayments": [
       {
-        "name": null,
-        "description": null,
-        "amount": 4223.5,
-        "amountPaid": null,
-        "currency": "USD",
-        "dueDate": 1553493600,
         "engine": "weblink",
-        "source": "DV12"
+        "source": "DV12",
+        "amount": 1375,
+        "dueDate": 1554876000,
+        "currency": "USD"
+      },
+      {
+        "engine": "weblink",
+        "source": "DV12",
+        "amount": 4278.5,
+        "dueDate": 1555567200,
+        "currency": "USD"
       }
     ],
     "terms": [
@@ -171,31 +149,31 @@ The booking component pushes information in the form of:
         "name": "Rental Agreement",
         "termsText": "Web Rental Agreement.  This area has room for numerous paragraphs that are meant to highlight the terms of your rental contract.  It is not the area to be placing the entire contract.\u003Cp\u003EIt is also the place where you could place a disclaimer, such as\u003Cb\u003E \u0022This act constitutes a rental agreement only and is not a legally binding contract.  It is subject to errors and omissions in availability, pricing and terms, and is subject to withdrawal without notice.\u0022\u003C\/b\u003E\n\u003Cp\u003E\n\u003Cb\u003EPLEASE NOTE:\u003C\/b\u003E  You have the option of declining travel Insurance by entering the Promo Code, \u003Cfont color=\u0027blue\u0027\u003E\u003Cb\u003EDeclineCSA\u003C\/b\u003E\u003C\/font\u003E in the \u0022Promo Code\u0022 Field below.",
         "format": "html",
-        "engine": "weblink",
-        "source": "DV12"
+        "source": "DV12",
+        "engine": "weblink"
       },
       {
         "name": "Reservation Contract",
         "termsText": "Reservation Contract.  This area has room for numerous paragraphs that are meant to highlight the terms of your rental contract.  It is \u003CB\u003ETHE\u003C\/B\u003E area to be placing the entire contract.\u003Cp\u003EIt is also the place where you could place a disclaimer, such as \u0022This act constitutes a rental agreement only and is not a legally binding contract.  It is subject to errors and omissions in availability, pricing and terms, and is subject to withdrawal without notice.\u0022\n\n\u003Cul\u003E\n            \u003Cli\u003EExchange bath towels\u003C\/li\u003E\n            \u003Cli\u003EMake the bed\u003C\/li\u003E\n            \u003Cli\u003EEmpty trash\u003C\/li\u003E\n            \u003Cli\u003ERefresh in-room amenities: soap, shampoo, lotions, dish soap, sponges and paper products.\u003C\/li\u003E\n\u003C\/ul\u003E",
         "format": "html",
-        "engine": "weblink",
-        "source": "DV12"
+        "source": "DV12",
+        "engine": "weblink"
       }
     ],
-    "paymentTypes": [
-      true,
-      true,
-      true,
-      true,
-      true
-    ],
+    "paymentTypes": {
+      "VISA": true,
+      "MC": true,
+      "DISC": true,
+      "AMEX": true,
+      "ACH": true
+    },
     "requireCVV": false,
-    "totalPrice": 2987.6,
-    "chargesSubTotal": 2287,
-    "chargesGrandTotal": 3210.01,
-    "chargesTaxTotal": 2386.20,
+    "totalPrice": 5653.5,
+    "chargesSubTotal": 5457.48,
+    "chargesGrandTotal": 6020.98,
+    "chargesTaxTotal": 563.5
   },
-  "conf": "7043",
+  "conf": "7074",
   "addresses": {
     "firstname": "LESTER",
     "lastname": "TESTER",
