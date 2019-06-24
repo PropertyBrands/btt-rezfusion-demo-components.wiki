@@ -3,6 +3,21 @@ This page provides a list of common terms that Rezfusion Hub documentation refer
 
 ***
 
+### Host Application
+The application in which a set of Components will render a Booking Engine.
+
+### Booking Engine
+Point of sale system portion of the Host Application's website.
+
+### Blueprint
+Public GraphQL based API that surfaces information and availability searches from Rezfusion Hub.
+
+### Components/Tags
+JavaScript based booking engine components provided by Rezfusion Hub. Components are also commonly referred to as Tags. Each Channel is provided a set of Components to use. The behavior of these Components is also configurable per Channel, allowing fine grained control of behavior across many different applications.
+
+### Theme
+A CSS stylesheet that is automatically included by Rezfusion Hub. Themes are (optionally) applied to Channels and can be re-used across many Channels.
+
 ### Organization
 The top level entity of any Rezfusion Hub account. An organization represents an "owner" for all Custom Categories, Channels, Connections, Rules, Tags, and Themes.
 
