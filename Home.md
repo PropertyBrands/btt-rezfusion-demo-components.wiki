@@ -3,7 +3,7 @@ Rezfusion Hub offers a rich vacation rental search experience via JavaScript. Th
 ## Core Concepts
 - [Glossary of Terms](glossary-of-terms)
 - [Rezfusion Hub Component Lifecycle](component-lifecycle)
-- Blueprint and GraphQL
+- [Blueprint and GraphQL](blueprint-and-graphql)
 
 ## Installation and basic usage
 - [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
