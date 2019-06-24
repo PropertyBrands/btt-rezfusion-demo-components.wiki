@@ -81,7 +81,7 @@ JSON;
   $json = json_encode(['query' => $query, 'variables' => $variables]);
 
   $ch = curl_init();
-  curl_setopt($ch, CURLOPT_URL, rezfusion_components_get_blueprint_url());
+  curl_setopt($ch, CURLOPT_URL, 'https://blueprint.rezfusion.com');
   curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
   curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
   curl_setopt($ch, CURLOPT_POSTFIELDS, $json);
