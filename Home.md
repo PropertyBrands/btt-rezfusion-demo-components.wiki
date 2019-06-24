@@ -2,9 +2,7 @@ Rezfusion Hub offers a rich vacation rental search experience via JavaScript. Th
 
 ## Core Concepts
 - [Glossary of Terms](glossary-of-terms)
-- Rezfusion Hub Component Lifecycle
-  - Channels and Host applications
-  - Compiling Components
+- [Rezfusion Hub Component Lifecycle](component-lifecycle)
 - Blueprint and GraphQL
 
 ## Installation and basic usage
