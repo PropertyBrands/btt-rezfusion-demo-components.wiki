@@ -12,10 +12,17 @@ The following sections of documentation assume a basic understanding of Rezfusio
 
 * [GraphQL Info](https://graphql.org/)
 * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+* Make sure to evaluate the schema documentation provided by Blueprint. You can find it in the top right hand corner of [https://blueprint.rezfusion.com](https://blueprint.rezfusion.com).
 
 ## Obtaining basic Item metadata
 
-Query:
+After creating a Channel and attaching some items. You can visit [https://blueprint.rezfusion.com](https://blueprint.rezfusion.com) to being making queries. 
+
+**NOTE: To use the following queries you must have a valid Channel URL. See your Organization administrator for details.**
+
+#### Retrieve Lodging Products with Category information
+
+First, let's look at the raw query. This query returns a list of lodging products for a particular Channel. We declare exactly the fields we need:
 
 ```
 query($channels:ChannelFilter!) {
@@ -36,4 +43,53 @@ query($channels:ChannelFilter!) {
     }
   }
 }
+```
+
+#### Example: Make a server to server HTTP request with PHP
+
+Being able to query information in the Blueprint UI is a very useful tool. And can be used when debugging information received from Components. But, what about if we need want to cache some information on an automated basis. We would want a periodic server to server call for that. The code below shows how to execute the call with cURL and PHP.
+
+```php
+<?php
+  $query = <<<'JSON'
+query($channels:ChannelFilter!) {
+  lodgingProducts(channels:$channels) {
+    results {
+      beds
+      baths
+      item {
+        id
+        name
+        category_values {
+          value {
+            name
+            id
+          }
+        }
+      }
+    }
+  }
+}
+JSON;
+
+  $variables = [
+    'channels' => [
+      'url' => $channel,
+    ]
+  ];
+
+  $json = json_encode(['query' => $query, 'variables' => $variables]);
+
+  $ch = curl_init();
+  curl_setopt($ch, CURLOPT_URL, rezfusion_components_get_blueprint_url());
+  curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
+  curl_setopt($ch, CURLOPT_CUSTOMREQUEST, 'POST');
+  curl_setopt($ch, CURLOPT_POSTFIELDS, $json);
+  curl_setopt($ch, CURLOPT_HTTPHEADER, [
+      'Content-Type: application/json;charset=utf-8',
+    ]
+  );
+
+  $response = curl_exec($ch);
+  return json_decode($response);
 ```
