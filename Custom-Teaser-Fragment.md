@@ -2,7 +2,7 @@
 
 **Warning: this is an advanced settings. Incorrectly overriding this setting could break your search.**
 
-Search result queries can be customized to add modify fields that are returned with our search results. This query can be modified in the admin dashboard, or via [runtime options override](override-components).
+Search result queries can be customized to add modify fields that are returned with our search results. This query can be modified in the admin dashboard, or via [runtime options override](run-time-component-options).
 
 ## Creating the Query
 
