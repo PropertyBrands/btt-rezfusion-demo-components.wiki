@@ -1,3 +1,5 @@
+The behaviors provided by Rezfusion Components are highly configurable in the administrative UI. However, it is also possible for developers to override these behaviors at run-time of the application.  
+
 <a name="configurationDefault"></a>
 
  `configurationDefault`
