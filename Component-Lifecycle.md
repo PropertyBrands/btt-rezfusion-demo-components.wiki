@@ -1,0 +1,1 @@
+![Components lifecycle](https://docs.google.com/drawings/d/e/2PACX-1vS_jsPZnXbcN1hAkFmoXKcA50Bm7cFj_0ZAxXAF_fW_shU8YchJi1FNaTqyqfWrhjHTDGKymGZ5aVtd/pub?w=1682&h=697)
