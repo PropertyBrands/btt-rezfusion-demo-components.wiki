@@ -29,6 +29,9 @@ Connections provide Items. Items represent any sort of travel product. For examp
 
 * Some API providers only send lodging data (such as an individual unit or door number)
 * Some API providers also send packaging information for other items besides lodging products. Like lift tickets or bike rentals.
+
+### Custom Category and Custom Category Value
+In order to facilitate robust data normalization across many Connections. Rezfusion Hub offers a mapping process to combine or re-name category values provided by Connections. Items are then tagged with Custom Category Values as they enter the system. Organization administrators may also configure Custom Categories to "Pass Through" values directly from the Connection. In this case, Rezfusion Hub will automatically maintain new values as they enter the system.
  
 ### Channel
 Channels are how data is exposed to the public. Organization administrators can use which Connections and items are associated with a Channel via Rules. Channels have robust configuration for how to search and display vacation rental data via Components. Channels can also have a Theme applied to them that provides a CSS stylesheet. Advanced users may decide to exclude the stylesheet and write all their own CSS styles.
