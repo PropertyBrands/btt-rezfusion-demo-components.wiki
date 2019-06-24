@@ -10,7 +10,7 @@ Rezfusion Hub offers a rich vacation rental search experience via JavaScript. Th
 ## Installation and basic usage
 - [Component Installation](https://github.com/bluetent/rezfusion-demo-components/wiki/Installation-Instructions)
 - [Pre-filling Form Components and Searches](https://github.com/bluetent/rezfusion-demo-components/wiki/Pre-filling-Forms)
-- CSS styling
+- CSS styling(css-classes)
 
 ## Advanced Topics
 - [Component Options](component-options)
