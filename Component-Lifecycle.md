@@ -1,1 +1,2 @@
 ![Components lifecycle](https://docs.google.com/drawings/d/e/2PACX-1vS_jsPZnXbcN1hAkFmoXKcA50Bm7cFj_0ZAxXAF_fW_shU8YchJi1FNaTqyqfWrhjHTDGKymGZ5aVtd/pub?w=2523&h=1046)
+[View Larger](https://docs.google.com/drawings/d/e/2PACX-1vS_jsPZnXbcN1hAkFmoXKcA50Bm7cFj_0ZAxXAF_fW_shU8YchJi1FNaTqyqfWrhjHTDGKymGZ5aVtd/pub?w=2523&h=1046)
