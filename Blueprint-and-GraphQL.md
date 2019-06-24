@@ -13,6 +13,27 @@ The following sections of documentation assume a basic understanding of Rezfusio
 * [GraphQL Info](https://graphql.org/)
 * [JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-## Obtaining a list of item IDs
+## Obtaining basic Item metadata
 
-To obtain information about individual lodging products....
+Query:
+
+```
+query($channels:ChannelFilter!) {
+  lodgingProducts(channels:$channels) {
+    results {
+      beds
+      baths
+      item {
+        id
+        name
+        category_values {
+          value {
+            name
+            id
+          }
+        }
+      }
+    }
+  }
+}
+```
