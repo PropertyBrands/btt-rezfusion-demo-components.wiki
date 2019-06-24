@@ -1,6 +1,6 @@
 The behaviors provided by Rezfusion Components are highly configurable in the administrative UI. However, it is also possible for developers to override these behaviors at run-time of the application.
 
-Instructions for how to interact with options at run-time cane be found [here](run-time-component-options).
+Instructions for how to interact with options at run-time can be found [here](run-time-component-options).
  
 
 <a name="configurationDefault"></a>
