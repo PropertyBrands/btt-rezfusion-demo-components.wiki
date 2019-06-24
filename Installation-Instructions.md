@@ -2,6 +2,14 @@
 
 Rezfusion Hub component installation is as simple as providing installing the JavaScript and CSS files on your website, and providing HTML elements for mounting the application to.
 
+## Prepping an application for install
+
+Rezfusion Components work best when added to a full width page, with a surrounding template that contains only a header and footer. There is no technical requirement that prevent the use of contained elements. But it is often best for user experience to include the search, details page, and booking confirmation components in a full width page template.
+
+### CSS Considerations
+
+The Component library makes use `flexbox` for layouts. So avoiding `display: flex` on the wrapper of each Component is recommended. Components also prefer `box-sizing: border-box`.
+
 ## Including Static Assets
 
 Login to Rezfusion Hub and click "CHANNELS" in the top bar menu. From there you can either administer your organization's existing channels or create a new one. After choosing which channel to administer, click the "Compile Tag" button to see the component configuration options. 
