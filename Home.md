@@ -1,10 +1,10 @@
 Rezfusion Hub offers a rich vacation rental search experience via JavaScript. The system is highly customizable, but also offers several ways for developers to interact with various behaviors of the search/book components. 
 
 ## Core Concepts
+- [Glossary of Terms](glossary-of-terms)
 - Rezfusion Hub Component Lifecycle
   - Channels and Host applications
   - Compiling Components
-  - Compile Time Options / Run time Options
 - Blueprint and GraphQL
 
 ## Installation and basic usage
@@ -17,4 +17,3 @@ Rezfusion Hub offers a rich vacation rental search experience via JavaScript. Th
 - [Overriding Component Options at Run Time](override-components)
   - [Providing Custom Sort Callbacks](custom-sorting)
   - [Returning Custom Fields in Queries](custom-teaser-fragment)
-- Building Landing pages
