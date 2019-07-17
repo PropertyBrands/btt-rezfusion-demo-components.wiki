@@ -27,7 +27,7 @@ Rezfusion components are intelligent enough to mount themselves without develope
 These values are configurable per channel in Rezfusion Hub.
 
 #### Looking for the Quick Search instructions?
-There are some minor differences to how the quick search is mounted! So, we gave it its own page:(Quick Search Installation)[quick-search-installation].
+There are some minor differences to how the quick search is mounted! So, we gave it its own page: [Quick Search Installation](quick-search-installation).
 
 ## Examples
 
