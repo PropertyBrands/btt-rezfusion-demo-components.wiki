@@ -26,6 +26,9 @@ Rezfusion components are intelligent enough to mount themselves without develope
 
 These values are configurable per channel in Rezfusion Hub.
 
+#### Looking for the Quick Search instructions?
+There are some minor differences to how the quick search is mounted! So, we gave it its own page:
+
 ## Examples
 
 This repository provides a minimalistic implementation of the component installation steps. See this HTML page for examples: https://github.com/bluetent/rezfusion-demo-components/blob/master/index.html
