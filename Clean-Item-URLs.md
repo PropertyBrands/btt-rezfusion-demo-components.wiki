@@ -34,8 +34,8 @@ query($channels ChannelFilter!) {
     results {
       item {
         id
-        name #Required only to identify the properties themselves
-        remote_id #Required only to identify the properties themselves
+        name
+        remote_id
       }
     }
   }
