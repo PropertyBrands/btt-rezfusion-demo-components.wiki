@@ -17,8 +17,6 @@ window.REZFUSION_COMPONENTS_ITEM_URL_MAP = {
 
 ## Generating the URL Map
 Users have 2 main options for generating the list of property IDs.
-
-### We can...
 * Manually create the URL map, hardcoding the property IDs and the URL.
 * Make an API call to Blueprint to list the IDs and other metadata to automatically create the URL Map.
 
