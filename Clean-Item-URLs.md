@@ -41,3 +41,112 @@ query($channels ChannelFilter!) {
   }
 }
 ```
+
+In the query above, `name` and `remote_id` are only useful for identifying individual items. The next step would be to hardcode the URL map in Host application templates, carefully mapping the `id` to a path already provided by the Host application.
+
+### Exploring more robust implementations
+Hard coding the URL map is ultimately not that scalable. It will work, but a better solution would be to automatically cache the IDs list, and some associated metadata a couple times a day. What could we do if we took our query above and brought along categories, too?
+
+### Query
+```
+query($channels ChannelFilter!) {
+  lodgingProducts(channels: $channels) {
+    results {
+      item {
+        id
+        name
+        remote_id
+        category_values {
+          value {
+            id
+            name
+            category {
+              id
+              name
+            }
+          }
+        }
+      }
+    }
+  }
+}
+```
+### Response
+```
+{
+  "data": {
+    "lodgingProducts": {
+      "results": [
+        {
+          "item": {
+            "id": "SXRlbToyODk=",
+            "name": "A Sweet Pad",
+            "remote_id": "ASWTPD",
+            "category_values": [
+              {
+                "value": {
+                  "id": 2,
+                  "name": "Somewheresville",
+                  "category": {
+                    "id": 1,
+                    "name": "Location"
+                  }
+                }
+              },
+              {
+                "value": {
+                  "id": 22,
+                  "name": "Condo",
+                  "category": {
+                    "id": 5,
+                    "name": "Type"
+                  }
+                }
+              },
+              {
+                "value": {
+                  "id": 31,
+                  "name": "Air Conditioning",
+                  "category": {
+                    "id": 7,
+                    "name": "Amenities"
+                  }
+                }
+              }
+            ]
+          }
+        },
+......
+```
+This gives us a lot more contextual information about individual items. Enough that we might be able to autogenerate a sensible path alias for each item ourselves:
+
+```js
+// De-structure `results` out of our response data.
+const { data: { lodgingProducts: { results } } } = blueprintResponse;
+
+// Initialize our URL map
+const urlMap = {};
+// A helper function to turn a string into a "slug"
+const slug = string => string.toLower().replace(/[^a-zA-Z0-9]+/g, '-');
+
+// Map results and create a path alias based on the location of the item
+// at the request of my SEO consultant.
+results.map((result) => {
+  const { item: name, id, category_values } = result;
+  const location = category_values.find((value) => value.category.name === "Location");
+  urlMap[id] = `/vacation-rentals/${slug(location.name)}/${slug(name)}`
+});
+
+export {
+  urlMap,
+}
+```
+
+This example would yield a URL map that looks like this:
+
+```js
+window.REZFUSION_COMPONENTS_ITEM_URL_MAP = {
+ "SXRlbToyODk=": "/vacation-rentals/somewheresville/a-sweet-pad",
+ ...
+}
+```
