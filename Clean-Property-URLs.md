@@ -10,7 +10,7 @@ Rezfusion Hub does not expose configuration to generate URL aliases. It is the r
 ```js
 window.REZFUSION_COMPONENTS_ITEM_URL_MAP = {
  "XRTAJ1SHAJ==": "/vacation-rentals/my-property-name",
- "XQSAJ1SFAT==" "/vacation-rentals/my-other-property-name",
+ "XQSAJ1SFAT==": "/vacation-rentals/my-other-property-name",
  ...
 }
 ```
@@ -21,3 +21,8 @@ Users have 2 main options for generating the list of property IDs.
 ### We can...
 * Manually create the URL map, hardcoding the property IDs and the URL.
 * Make an API call to Blueprint to list the IDs and other metadata to automatically create the URL Map.
+
+In either case, we need to ask (Blueprint)[graphql-and-blueprint] what properties are attached to the Channel we are work with, and what their IDs are.
+
+#### Before continuing...
+If you haven't explored the page about (Blueprint)[graphql-and-blueprint] OR read the (Glossary of Terms)[glossary-of-terms], we recommend at least skimming those pieces of documentation first.
