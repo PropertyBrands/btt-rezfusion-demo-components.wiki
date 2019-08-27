@@ -1,1 +1,2 @@
-Component Options
+# Component Options
+
