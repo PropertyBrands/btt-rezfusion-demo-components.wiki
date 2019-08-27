@@ -1,7 +1,8 @@
 The behaviors provided by Rezfusion Components are highly configurable in the administrative UI. However, it is also possible for developers to override these behaviors at run-time of the application.
 
 Instructions for how to interact with options at run-time can be found [here](run-time-component-options).
- 
+
+`v1.1.5 Aug 27, 2019`
 
 <a name="configurationDefault"></a>
 
@@ -15,9 +16,12 @@ Component Configuration Options
         * [`.elements`](#configurationDefault.settings.elements)
             * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
             * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+            * [`.ConfirmationPage`](#configurationDefault.settings.elements.ConfirmationPage)
+            * [`.QuickSearch`](#configurationDefault.settings.elements.QuickSearch)
         * ~~[`.showCustomCategories`](#configurationDefault.settings.showCustomCategories)~~
         * [`.folder`](#configurationDefault.settings.folder)
         * [`.guid`](#configurationDefault.settings.guid)
+        * [`.dataLayerVariable`](#configurationDefault.settings.dataLayerVariable)
         * [`.components`](#configurationDefault.settings.components)
             * [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
                 * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
@@ -26,8 +30,16 @@ Component Configuration Options
                 * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
                 * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
                 * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+                * [`.showExactRangeToggles`](#configurationDefault.settings.components.SearchProvider.showExactRangeToggles)
+                * [`.contactNumber`](#configurationDefault.settings.components.SearchProvider.contactNumber)
+                * [`.nonBookableResults`](#configurationDefault.settings.components.SearchProvider.nonBookableResults)
+                * [`.nonBookableThreshold`](#configurationDefault.settings.components.SearchProvider.nonBookableThreshold)
+                * [`.zeroResultMessage`](#configurationDefault.settings.components.SearchProvider.zeroResultMessage)
+                * [`.teaserImageSize`](#configurationDefault.settings.components.SearchProvider.teaserImageSize)
+                * [`.enableReviews`](#configurationDefault.settings.components.SearchProvider.enableReviews)
             * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
                 * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+                * [`.confirmationPage`](#configurationDefault.settings.components.AvailabilitySearchConsumer.confirmationPage)
                 * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
                     * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
                     * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
@@ -43,6 +55,13 @@ Component Configuration Options
                     * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
                     * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
                     * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+            * [`.QuickSearch`](#configurationDefault.settings.components.QuickSearch)
+                * [`.className`](#configurationDefault.settings.components.QuickSearch.className)
+                * [`.searchPath`](#configurationDefault.settings.components.QuickSearch.searchPath)
+                * [`.maxSizes`](#configurationDefault.settings.components.QuickSearch.maxSizes)
+                    * [`.smallMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth)
+                    * [`.largeMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth)
+                * [`.domNode`](#configurationDefault.settings.components.QuickSearch.domNode)
             * [`.Map`](#configurationDefault.settings.components.Map)
                 * [`.id`](#configurationDefault.settings.components.Map.id)
                 * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
@@ -59,6 +78,7 @@ Component Configuration Options
                 * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
                     * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
                     * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+                * [`.priceDisplayFormat`](#configurationDefault.settings.components.QuoteList.priceDisplayFormat)
             * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
                 * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
                     * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
@@ -66,6 +86,11 @@ Component Configuration Options
                     * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
                     * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
                     * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+                    * [`.showMontageGallery`](#configurationDefault.settings.components.DetailsPage.options.showMontageGallery)
+                    * [`.heroImageSize`](#configurationDefault.settings.components.DetailsPage.options.heroImageSize)
+                    * [`.fullScreenImageSize`](#configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize)
+                    * [`.fullScreenShowThumbnail`](#configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail)
+                    * [`.showReviews`](#configurationDefault.settings.components.DetailsPage.options.showReviews)
     * [`.realms`](#configurationDefault.realms)
 
 
@@ -88,9 +113,12 @@ Configuration Settings
     * [`.elements`](#configurationDefault.settings.elements)
         * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
         * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+        * [`.ConfirmationPage`](#configurationDefault.settings.elements.ConfirmationPage)
+        * [`.QuickSearch`](#configurationDefault.settings.elements.QuickSearch)
     * ~~[`.showCustomCategories`](#configurationDefault.settings.showCustomCategories)~~
     * [`.folder`](#configurationDefault.settings.folder)
     * [`.guid`](#configurationDefault.settings.guid)
+    * [`.dataLayerVariable`](#configurationDefault.settings.dataLayerVariable)
     * [`.components`](#configurationDefault.settings.components)
         * [`.SearchProvider`](#configurationDefault.settings.components.SearchProvider)
             * [`.endpoint`](#configurationDefault.settings.components.SearchProvider.endpoint)
@@ -99,8 +127,16 @@ Configuration Settings
             * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
             * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
             * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+            * [`.showExactRangeToggles`](#configurationDefault.settings.components.SearchProvider.showExactRangeToggles)
+            * [`.contactNumber`](#configurationDefault.settings.components.SearchProvider.contactNumber)
+            * [`.nonBookableResults`](#configurationDefault.settings.components.SearchProvider.nonBookableResults)
+            * [`.nonBookableThreshold`](#configurationDefault.settings.components.SearchProvider.nonBookableThreshold)
+            * [`.zeroResultMessage`](#configurationDefault.settings.components.SearchProvider.zeroResultMessage)
+            * [`.teaserImageSize`](#configurationDefault.settings.components.SearchProvider.teaserImageSize)
+            * [`.enableReviews`](#configurationDefault.settings.components.SearchProvider.enableReviews)
         * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
             * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+            * [`.confirmationPage`](#configurationDefault.settings.components.AvailabilitySearchConsumer.confirmationPage)
             * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
                 * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
                 * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
@@ -116,6 +152,13 @@ Configuration Settings
                 * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
                 * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
                 * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+        * [`.QuickSearch`](#configurationDefault.settings.components.QuickSearch)
+            * [`.className`](#configurationDefault.settings.components.QuickSearch.className)
+            * [`.searchPath`](#configurationDefault.settings.components.QuickSearch.searchPath)
+            * [`.maxSizes`](#configurationDefault.settings.components.QuickSearch.maxSizes)
+                * [`.smallMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth)
+                * [`.largeMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth)
+            * [`.domNode`](#configurationDefault.settings.components.QuickSearch.domNode)
         * [`.Map`](#configurationDefault.settings.components.Map)
             * [`.id`](#configurationDefault.settings.components.Map.id)
             * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
@@ -132,6 +175,7 @@ Configuration Settings
             * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
                 * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
                 * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+            * [`.priceDisplayFormat`](#configurationDefault.settings.components.QuoteList.priceDisplayFormat)
         * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
             * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
                 * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
@@ -139,6 +183,11 @@ Configuration Settings
                 * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
                 * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
                 * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+                * [`.showMontageGallery`](#configurationDefault.settings.components.DetailsPage.options.showMontageGallery)
+                * [`.heroImageSize`](#configurationDefault.settings.components.DetailsPage.options.heroImageSize)
+                * [`.fullScreenImageSize`](#configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize)
+                * [`.fullScreenShowThumbnail`](#configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail)
+                * [`.showReviews`](#configurationDefault.settings.components.DetailsPage.options.showReviews)
 
 
 * * *
@@ -159,6 +208,8 @@ Map container components to DOM elements.
 * [`.elements`](#configurationDefault.settings.elements)
     * [`.AvailContainer`](#configurationDefault.settings.elements.AvailContainer)
     * [`.DetailsPageContainer`](#configurationDefault.settings.elements.DetailsPageContainer)
+    * [`.ConfirmationPage`](#configurationDefault.settings.elements.ConfirmationPage)
+    * [`.QuickSearch`](#configurationDefault.settings.elements.QuickSearch)
 
 
 * * *
@@ -189,6 +240,36 @@ Details Page Element ID
 | Name | Type | Description |
 | --- | --- | --- |
 | DetailsPageContainer | <code>String</code> | ID of the element to attach the details page component. |
+
+
+* * *
+
+<a name="configurationDefault.settings.elements.ConfirmationPage"></a>
+
+### `elements.ConfirmationPage`
+Confirmation Page Element ID
+
+**Kind**: static property of [<code>elements</code>](#configurationDefault.settings.elements)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| ConfirmationPage | <code>String</code> | ID of the element to attach the confirmation page component. |
+
+
+* * *
+
+<a name="configurationDefault.settings.elements.QuickSearch"></a>
+
+### `elements.QuickSearch`
+Quick Search CSS Selectors
+
+**Kind**: static property of [<code>elements</code>](#configurationDefault.settings.elements)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| Comma-delimited | <code>String</code> | list of CSS selectors to mount quick-search components in. |
 
 
 * * *
@@ -243,6 +324,22 @@ Will automatically get pulled into options.
 
 * * *
 
+<a name="configurationDefault.settings.dataLayerVariable"></a>
+
+## `settings.dataLayerVariable`
+Google Tag Manager dataLayer variable
+Use the default or use a custom variable name.
+
+**Kind**: static property of [<code>settings</code>](#configurationDefault.settings)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [dataLayerVariable] | <code>String</code> | Tag manager data layer variable name. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components"></a>
 
 ## `settings.components`
@@ -265,8 +362,16 @@ These can be overridden via realms.
         * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
         * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
         * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+        * [`.showExactRangeToggles`](#configurationDefault.settings.components.SearchProvider.showExactRangeToggles)
+        * [`.contactNumber`](#configurationDefault.settings.components.SearchProvider.contactNumber)
+        * [`.nonBookableResults`](#configurationDefault.settings.components.SearchProvider.nonBookableResults)
+        * [`.nonBookableThreshold`](#configurationDefault.settings.components.SearchProvider.nonBookableThreshold)
+        * [`.zeroResultMessage`](#configurationDefault.settings.components.SearchProvider.zeroResultMessage)
+        * [`.teaserImageSize`](#configurationDefault.settings.components.SearchProvider.teaserImageSize)
+        * [`.enableReviews`](#configurationDefault.settings.components.SearchProvider.enableReviews)
     * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
         * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+        * [`.confirmationPage`](#configurationDefault.settings.components.AvailabilitySearchConsumer.confirmationPage)
         * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
             * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
             * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
@@ -282,6 +387,13 @@ These can be overridden via realms.
             * [`.showNightlyPrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showNightlyPrices)
             * [`.showUnavailablePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showUnavailablePrices)
             * [`.requirePrices`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.requirePrices)
+    * [`.QuickSearch`](#configurationDefault.settings.components.QuickSearch)
+        * [`.className`](#configurationDefault.settings.components.QuickSearch.className)
+        * [`.searchPath`](#configurationDefault.settings.components.QuickSearch.searchPath)
+        * [`.maxSizes`](#configurationDefault.settings.components.QuickSearch.maxSizes)
+            * [`.smallMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth)
+            * [`.largeMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth)
+        * [`.domNode`](#configurationDefault.settings.components.QuickSearch.domNode)
     * [`.Map`](#configurationDefault.settings.components.Map)
         * [`.id`](#configurationDefault.settings.components.Map.id)
         * [`.apiKey`](#configurationDefault.settings.components.Map.apiKey)
@@ -298,6 +410,7 @@ These can be overridden via realms.
         * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
             * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
             * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+        * [`.priceDisplayFormat`](#configurationDefault.settings.components.QuoteList.priceDisplayFormat)
     * [`.DetailsPage`](#configurationDefault.settings.components.DetailsPage)
         * [`.options`](#configurationDefault.settings.components.DetailsPage.options)
             * [`.showLargeAvailabilityCalendar`](#configurationDefault.settings.components.DetailsPage.options.showLargeAvailabilityCalendar)
@@ -305,6 +418,11 @@ These can be overridden via realms.
             * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
             * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
             * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+            * [`.showMontageGallery`](#configurationDefault.settings.components.DetailsPage.options.showMontageGallery)
+            * [`.heroImageSize`](#configurationDefault.settings.components.DetailsPage.options.heroImageSize)
+            * [`.fullScreenImageSize`](#configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize)
+            * [`.fullScreenShowThumbnail`](#configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail)
+            * [`.showReviews`](#configurationDefault.settings.components.DetailsPage.options.showReviews)
 
 
 * * *
@@ -329,6 +447,13 @@ Search API option
     * [`.sort`](#configurationDefault.settings.components.SearchProvider.sort)
     * [`.sortOptions`](#configurationDefault.settings.components.SearchProvider.sortOptions)
     * [`.teaserFragment`](#configurationDefault.settings.components.SearchProvider.teaserFragment)
+    * [`.showExactRangeToggles`](#configurationDefault.settings.components.SearchProvider.showExactRangeToggles)
+    * [`.contactNumber`](#configurationDefault.settings.components.SearchProvider.contactNumber)
+    * [`.nonBookableResults`](#configurationDefault.settings.components.SearchProvider.nonBookableResults)
+    * [`.nonBookableThreshold`](#configurationDefault.settings.components.SearchProvider.nonBookableThreshold)
+    * [`.zeroResultMessage`](#configurationDefault.settings.components.SearchProvider.zeroResultMessage)
+    * [`.teaserImageSize`](#configurationDefault.settings.components.SearchProvider.teaserImageSize)
+    * [`.enableReviews`](#configurationDefault.settings.components.SearchProvider.enableReviews)
 
 
 * * *
@@ -445,6 +570,133 @@ or remove existing ones from the query.
 
 * * *
 
+<a name="configurationDefault.settings.components.SearchProvider.showExactRangeToggles"></a>
+
+#### `SearchProvider.showExactRangeToggles`
+Use Exact Values for Range Filters
+Select whether bedroom, bathroom, occupancy filters
+will allow guests to search by the exact match.
+
+If not set, search filters will search by the minimum value.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showExactRangeToggles] | <code>Boolean</code> | Toggle whether to search my minimum or exact value. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.contactNumber"></a>
+
+#### `SearchProvider.contactNumber`
+Contact Number
+
+A telephone number for customers to call to inquire about bookings.
+Leave unset to not display a number.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type |
+| --- | --- |
+| [contactNumber] | <code>String</code> |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.nonBookableResults"></a>
+
+#### `SearchProvider.nonBookableResults`
+Minimum Stay Rule Results
+
+By enabling this option, when each guests search for N nights stay,
+you can show any units with minimum of N+ nights or even monthly units.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [nonBookableResults] | <code>Boolean</code> | Show units with availability, but do not meet availability restrictions. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.nonBookableThreshold"></a>
+
+#### `SearchProvider.nonBookableThreshold`
+Minimum Stay Rule Threshold
+
+If it is an integer, non-bookable results will be automatically included
+in search results if the total number of bookable results is equal to or less than the threshold.
+Set to 0 to only include non-bookable results when no bookable results are
+available.
+Set to -1 to disable.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [nonBookableThreshold] | <code>Number</code> | Maximum number of results to display non bookable results. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.zeroResultMessage"></a>
+
+#### `SearchProvider.zeroResultMessage`
+Zero Result Message
+
+Message to show users when search returns zero available properties.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [zeroResultMessage] | <code>String</code> | Message to show users when zero properties are available. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.teaserImageSize"></a>
+
+#### `SearchProvider.teaserImageSize`
+Teaser Image Size
+
+Set the image size for the teaser image.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [teaserImageSize] | <code>Number</code> | Size for the teaser image. Values can be -1, 0, 1, 2, 3, 4. Set to -1 to use default. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.SearchProvider.enableReviews"></a>
+
+#### `SearchProvider.enableReviews`
+Enable Reviews
+
+Enable review functionality for the channel.
+
+**Kind**: static property of [<code>SearchProvider</code>](#configurationDefault.settings.components.SearchProvider)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [enableReviews] | <code>Boolean</code> | Enables or disables reviews for the channel. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.AvailabilitySearchConsumer"></a>
 
 ### `components.AvailabilitySearchConsumer`
@@ -460,6 +712,7 @@ Availability Search API Settings
 
 * [`.AvailabilitySearchConsumer`](#configurationDefault.settings.components.AvailabilitySearchConsumer)
     * [`.spsDomain`](#configurationDefault.settings.components.AvailabilitySearchConsumer.spsDomain)
+    * [`.confirmationPage`](#configurationDefault.settings.components.AvailabilitySearchConsumer.confirmationPage)
     * [`.options`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options)
         * [`.showAdultsChildren`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showAdultsChildren)
         * [`.showFlex`](#configurationDefault.settings.components.AvailabilitySearchConsumer.options.showFlex)
@@ -492,6 +745,22 @@ Enter the URL for the secure payment server.
 | Name | Type | Description |
 | --- | --- | --- |
 | spsDomain | <code>String</code> | Path to the secure payment service. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.AvailabilitySearchConsumer.confirmationPage"></a>
+
+#### `AvailabilitySearchConsumer.confirmationPage`
+Booking Confirmation Page URL.
+Enter the full path to the confirmation page.
+
+**Kind**: static property of [<code>AvailabilitySearchConsumer</code>](#configurationDefault.settings.components.AvailabilitySearchConsumer)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| confirmationPage | <code>String</code> | Full url to the confirmation page. |
 
 
 * * *
@@ -764,6 +1033,125 @@ Dates without prices will be considered unavailable regardless of availability s
 
 * * *
 
+<a name="configurationDefault.settings.components.QuickSearch"></a>
+
+### `components.QuickSearch`
+QuickSearch component options
+
+**Kind**: static property of [<code>components</code>](#configurationDefault.settings.components)
+**Properties**
+
+| Name | Type |
+| --- | --- |
+| Options | <code>Object</code> |
+
+
+* [`.QuickSearch`](#configurationDefault.settings.components.QuickSearch)
+    * [`.className`](#configurationDefault.settings.components.QuickSearch.className)
+    * [`.searchPath`](#configurationDefault.settings.components.QuickSearch.searchPath)
+    * [`.maxSizes`](#configurationDefault.settings.components.QuickSearch.maxSizes)
+        * [`.smallMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth)
+        * [`.largeMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth)
+    * [`.domNode`](#configurationDefault.settings.components.QuickSearch.domNode)
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.className"></a>
+
+#### `QuickSearch.className`
+CSS Class name to add to the element.
+
+**Kind**: static property of [<code>QuickSearch</code>](#configurationDefault.settings.components.QuickSearch)
+**Properties**
+
+| Type |
+| --- |
+| <code>String</code> |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.searchPath"></a>
+
+#### `QuickSearch.searchPath`
+Search path to point to
+
+**Kind**: static property of [<code>QuickSearch</code>](#configurationDefault.settings.components.QuickSearch)
+**Properties**
+
+| Type |
+| --- |
+| <code>String</code> |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.maxSizes"></a>
+
+#### `QuickSearch.maxSizes`
+Breakpoint sizes
+
+**Kind**: static property of [<code>QuickSearch</code>](#configurationDefault.settings.components.QuickSearch)
+**Properties**
+
+| Type |
+| --- |
+| <code>Object</code> |
+
+
+* [`.maxSizes`](#configurationDefault.settings.components.QuickSearch.maxSizes)
+    * [`.smallMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth)
+    * [`.largeMinWidth`](#configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth)
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.maxSizes.smallMinWidth"></a>
+
+##### `maxSizes.smallMinWidth`
+Small breakpoint
+
+**Kind**: static property of [<code>maxSizes</code>](#configurationDefault.settings.components.QuickSearch.maxSizes)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [smallMinWidth] | <code>Number</code> | Pixel width to add the small class. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.maxSizes.largeMinWidth"></a>
+
+##### `maxSizes.largeMinWidth`
+Small breakpoint
+
+**Kind**: static property of [<code>maxSizes</code>](#configurationDefault.settings.components.QuickSearch.maxSizes)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [largeMinWidth] | <code>Number</code> | Pixel width to add the large class. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.QuickSearch.domNode"></a>
+
+#### `QuickSearch.domNode`
+HTML Element wrapping the element.
+
+**Kind**: static property of [<code>QuickSearch</code>](#configurationDefault.settings.components.QuickSearch)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [domNode] | <code>HTMLElement</code> | Used to determine the breakpoint classes. |
+
+
+* * *
+
 <a name="configurationDefault.settings.components.Map"></a>
 
 ### `components.Map`
@@ -1004,6 +1392,7 @@ QuoteList component options
     * [`.buttons`](#configurationDefault.settings.components.QuoteList.buttons)
         * [`.book`](#configurationDefault.settings.components.QuoteList.buttons.book)
         * [`.quote`](#configurationDefault.settings.components.QuoteList.buttons.quote)
+    * [`.priceDisplayFormat`](#configurationDefault.settings.components.QuoteList.priceDisplayFormat)
 
 
 * * *
@@ -1058,6 +1447,30 @@ Details quote button lable
 
 * * *
 
+<a name="configurationDefault.settings.components.QuoteList.priceDisplayFormat"></a>
+
+#### `QuoteList.priceDisplayFormat`
+Price Display Format
+
+Choose an option to break the total price down by travelers, nights, etc..
+
+**Kind**: static property of [<code>QuoteList</code>](#configurationDefault.settings.components.QuoteList)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| priceDisplayFormat | <code>Number</code> | The type of the price display format. |
+
+**Example**
+```js
+'Price Per Night': 8,
+'Price Per Week': 16,
+'Price Per Person': 64,
+'Price Per Stay': 128,
+```
+
+* * *
+
 <a name="configurationDefault.settings.components.DetailsPage"></a>
 
 ### `components.DetailsPage`
@@ -1078,6 +1491,11 @@ Details Page component options
         * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
         * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
         * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+        * [`.showMontageGallery`](#configurationDefault.settings.components.DetailsPage.options.showMontageGallery)
+        * [`.heroImageSize`](#configurationDefault.settings.components.DetailsPage.options.heroImageSize)
+        * [`.fullScreenImageSize`](#configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize)
+        * [`.fullScreenShowThumbnail`](#configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail)
+        * [`.showReviews`](#configurationDefault.settings.components.DetailsPage.options.showReviews)
 
 
 * * *
@@ -1101,6 +1519,11 @@ Details page options
     * [`.showMap`](#configurationDefault.settings.components.DetailsPage.options.showMap)
     * [`.showVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.showVirtualTour)
     * [`.promoteVirtualTour`](#configurationDefault.settings.components.DetailsPage.options.promoteVirtualTour)
+    * [`.showMontageGallery`](#configurationDefault.settings.components.DetailsPage.options.showMontageGallery)
+    * [`.heroImageSize`](#configurationDefault.settings.components.DetailsPage.options.heroImageSize)
+    * [`.fullScreenImageSize`](#configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize)
+    * [`.fullScreenShowThumbnail`](#configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail)
+    * [`.showReviews`](#configurationDefault.settings.components.DetailsPage.options.showReviews)
 
 
 * * *
@@ -1181,6 +1604,89 @@ Show the virtual tour within the property slideshow.
 | Name | Type | Description |
 | --- | --- | --- |
 | [promoteVirtualTour] | <code>Boolean</code> | Promote virtual tour to hero slideshow. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.DetailsPage.options.showMontageGallery"></a>
+
+##### `options.showMontageGallery`
+Show Montage Gallery
+
+Show three images in a tile or un-check to show a single image.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showMontageGallery] | <code>Boolean</code> | Show the montage gallery, or a single image. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.DetailsPage.options.heroImageSize"></a>
+
+##### `options.heroImageSize`
+Hero Image / Montage Gallery Image Size
+
+Set the image size for the details page hero image. This also applies to the montage gallery.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [heroImageSize] | <code>Number</code> | Size for the hero image. Values can be -1, 0, 1, 2, 3, 4. Set to -1 to use default. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.DetailsPage.options.fullScreenImageSize"></a>
+
+##### `options.fullScreenImageSize`
+Full Screen Image Size
+
+Set the image size for the full screen slideshow.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [heroImageSize] | <code>Number</code> | Size for the full screen image. Values can be -1, 0, 1, 2, 3, 4. Set to -1 to use default. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.DetailsPage.options.fullScreenShowThumbnail"></a>
+
+##### `options.fullScreenShowThumbnail`
+Show Thumbnails in Fullscreen Gallery
+
+Enables image thumbnails in fullscreen gallery. Galley will try to use the smallest images provided for thumbnail.
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [fullScreenShowThumbnail] | <code>Boolean</code> | Enables or disable full screen thumbnails. |
+
+
+* * *
+
+<a name="configurationDefault.settings.components.DetailsPage.options.showReviews"></a>
+
+##### `options.showReviews`
+Show Reviews
+
+**Kind**: static property of [<code>options</code>](#configurationDefault.settings.components.DetailsPage.options)
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| [showReviews] | <code>Boolean</code> | Show reviews on details page. |
 
 
 * * *
