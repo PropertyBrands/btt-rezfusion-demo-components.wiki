@@ -39,6 +39,6 @@ Channels are how data is exposed to the public. Organization administrators can 
 ### Rule
 Rules provide a mechanism for users to create subsets of properties. Rules can then be attached to a Channel to "send items live". This gives users lots of flexibility to administer which properties are deployed where. Rules can be defined in a few ways:
 
-* Provided by a Connection - When a Connection based Rule is created, it selects _all_ items provided by a particular Channel. When new items are added, they are also added to the Rule automatically.
+* Provided by a Connection - When a Connection based Rule is created, it selects _all_ items provided by a particular Connection. When new items are added, they are also added to the Rule automatically.
 * Individual Items - Granular per Item based rules. There is no automated maintenance of individual item Rules, but these can be useful for creating very targeted landing pages.
 * Tagged with a Category Value - Category Value based Rules are very powerful. These allow users to select properties by Amenity, Location, View, or any other category values that have been entered into the system. These types of Rules are useful if you are creating a Channel that markets a particular area or condo complex. These Rules are also self maintaining. So as Items enter the system that have these tags, or if the tags leave the system, the Rule will be automatically updated with new data.
