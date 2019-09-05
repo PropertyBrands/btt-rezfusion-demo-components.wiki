@@ -4,6 +4,10 @@ Rezfusion Hub component installation is as simple as providing installing the Ja
 
 Rezfusion Components work best when added to a full width page, with a surrounding template that contains only a header and footer. There is no technical requirement that prevent the use of contained elements. But it is often best for user experience to include the search, details page, and booking confirmation components in a full width page template.
 
+### Known Incompatibilities
+
+* Components are not functional inside of `iframe` elements.
+
 ### CSS Considerations
 
 The Component library makes use `flexbox` for layouts. So avoiding `display: flex` on the wrapper of each Component is recommended. Components also prefer `box-sizing: border-box`.
