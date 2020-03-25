@@ -71,6 +71,6 @@ Custom styles can be applied via stylesheets attached to the page. In order to f
     - `bt-chooser--tooltip`
     - `bt-chooser--submit`
     - `bt-chooser--searched`
-      - `bt-chooser--searched__list`
-        - `bt-chooser--searched__list__focused`
-      - `bt-chooser--searched__list__breadcrumbs`
+      - `bt-chooser--searched__item`
+        - `bt-chooser--searched__item__focused`
+      - `bt-chooser--searched__item__breadcrumbs`
