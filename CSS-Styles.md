@@ -62,20 +62,15 @@ Custom styles can be applied via stylesheets attached to the page. In order to f
     - footer
       - `bt-clear-filters`
       - `bt-modal-toggle bt-modal-toggle--filters bt-modal-toggle--close`
-
-### Details Page
-- `bt-details`
-  - `bt-details-wrapper`
-    - `bt-details__content-left`
-      - `bt-details__heading`
-      - `bt-details__info`
-        - ...
-      - `bt-details__info`
-        - ...
-      - `bt-details__tour`
-        - ...
-      - `bt-details__[category name]`
-        - ...
-      - `bt-details__avail-calendar`
-        - ...
-    - `bt-details__content-right`
+### Chooser
+- `bt-chooser`
+  - `bt-chooser--wrapper`
+    - `bt-chooser--label__audible`
+    - `bt-chooser--input`
+      - `bt-chooser--input__error`
+    - `bt-chooser--tooltip`
+    - `bt-chooser--submit`
+    - `bt-chooser--searched`
+      - `bt-chooser--searched__list`
+        - `bt-chooser--searched__list__focused`
+      - `bt-chooser--searched__list__breadcrumbs`
