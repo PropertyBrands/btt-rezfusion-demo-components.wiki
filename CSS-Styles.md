@@ -68,7 +68,6 @@ Custom styles can be applied via stylesheets attached to the page. In order to f
     - `bt-chooser--label__audible`
     - `bt-chooser--input`
       - `bt-chooser--input__error`
-    - `bt-chooser--tooltip`
     - `bt-chooser--submit`
     - `bt-chooser--searched`
       - `bt-chooser--searched__item`
