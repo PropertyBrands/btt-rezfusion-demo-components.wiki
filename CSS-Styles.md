@@ -62,6 +62,7 @@ Custom styles can be applied via stylesheets attached to the page. In order to f
     - footer
       - `bt-clear-filters`
       - `bt-modal-toggle bt-modal-toggle--filters bt-modal-toggle--close`
+
 ### Chooser
 - `bt-chooser`
   - `bt-chooser--wrapper`
@@ -73,3 +74,19 @@ Custom styles can be applied via stylesheets attached to the page. In order to f
       - `bt-chooser--searched__item`
         - `bt-chooser--searched__item__focused`
       - `bt-chooser--searched__item__breadcrumbs`
+
+### Details Page
+- `bt-details`
+  - `bt-details-wrapper`
+    - `bt-details__content-left`
+      - `bt-details__heading`
+        - `bt-details__info`
+          - `...`
+        - `bt-details__tour`
+          - `...`
+        - `bt-details__[category name]`
+          - `...`
+        - `bt-details__avail-calendar`
+          - `...`
+    - `bt-details__content-right`
+      - `...`
